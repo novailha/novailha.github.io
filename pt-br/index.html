@@ -33,7 +33,7 @@ en_url: /
   <h2>{{ t.roadmap.title }}</h2>
   <ol class="rows roadmap">{% for r in t.roadmap.items %}<li{% if forloop.first %} class="active" aria-current="step"{% endif %}><b>{{ r.when }}</b><div><strong>{{ r.title }}</strong><br>{{ r.text }}</div></li>{% endfor %}</ol>
 </section>
-<section class="alt"><div class="wrap prose">
+<section id="faq" class="alt"><div class="wrap prose">
   <h2>{{ t.faq.title }}</h2>
   {% for q in t.faq.items %}<details><summary>{{ q.q }}</summary><p>{{ q.a }}</p></details>{% endfor %}
 </div></section>
