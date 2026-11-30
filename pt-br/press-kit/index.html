@@ -7,6 +7,16 @@ en_url: /press-kit/
 {% assign t = site.data[page.lang] %}
 {% assign s = site.data.site %}
 <p>{{ t.press.intro }}</p>
+<h2>{{ t.press.trailer }}</h2>
+<div class="video">
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Vv07zTTI7N4"
+    title="Trailer de ROBOTS EVERYWHERE!"
+    loading="lazy"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen></iframe>
+</div>
+<p><a class="btn" href="{{ s.steam_url }}">{{ t.press.visit_steam }}</a></p>
 <h2>{{ t.press.facts }}</h2>
 {% include glance.html %}
 <h2>{{ t.press.about }}</h2>

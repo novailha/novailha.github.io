@@ -1,7 +1,7 @@
 base: /
 notfound: Back to the game
 nav:
-  steam: Steam - coming soon
+  steam: Visit on Steam
   press: Press Kit
   faq: FAQ
   contact: Contact
@@ -15,7 +15,7 @@ meta:
 hero:
   badge: Hidden object game for PC
   tagline: The humans faded away. The robots kept the world running.
-  wishlist: Steam page coming soon
+  wishlist: Wishlist on Steam
   more: What is it?
   chips: [PC, Single player, Chill, Wholesome, Controller support, Steam Deck planned]
 about:
@@ -56,27 +56,29 @@ glance:
 roadmap:
   title: What's next
   items:
-    - { when: Now, title: Steam page coming soon, text: "The store page is in preparation." }
+    - { when: Now, title: Wishlist on Steam, text: "Visit the Steam store page and wishlist the game." }
     - { when: Next, title: Free demo, text: "Date to be announced." }
     - { when: Later, title: Full release, text: "Date to be announced." }
 faq:
   title: Questions
   items:
-    - { q: "Is there a demo?", a: "A free demo is planned. Announcements will be shared when the Steam page launches." }
+    - { q: "Is there a demo?", a: "A free demo is planned. Announcements will be shared on our Steam page." }
     - { q: "Is it single player?", a: "Yes, it is a single player game with no timers or penalties." }
     - { q: "Is Linux supported?", a: "Yes. ROBOTS EVERYWHERE! will support Linux alongside Windows." }
     - { q: "Does it support controllers?", a: "Yes, controller support is planned." }
     - { q: "Does the project use generative AI?", a: "Code assist tools were used. All other assets were created by humans, with no generative AI used." }
     - { q: "Who made this game?", a: "Nova Ilha Estúdio, a tiny studio from Florianópolis, Brazil." }
 cta:
-  title: Steam page coming soon
-  text: "The game is in development. Follow our studio for updates and the Steam launch."
-  button: Coming soon
+  title: Wishlist on Steam
+  text: "The game is in development. Follow its Steam page for updates and launch news."
+  button: Visit Steam
 press_line: "Press Kit and creators:"
 press:
   intro: "Facts, texts and images for articles and videos. Need something else? Write to us."
   facts: Facts
   about: About the game
+  trailer: Trailer
+  visit_steam: Visit on Steam
   download: Download the press kit
 contact:
   email: Email for our reply

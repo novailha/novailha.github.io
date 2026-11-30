@@ -1,7 +1,7 @@
 base: /pt-br/
 notfound: Voltar ao jogo
 nav:
-  steam: Steam - em breve
+  steam: Ver na Steam
   press: Kit de imprensa
   faq: Perguntas frequentes
   contact: Contato
@@ -15,7 +15,7 @@ meta:
 hero:
   badge: Jogo de objetos ocultos para PC
   tagline: Os humanos sumiram. Os robôs continuaram cuidando do mundo.
-  wishlist: Página da Steam em breve
+  wishlist: Lista de desejos na Steam
   more: O que é?
   chips: [PC, Um jogador, Relaxante, Aconchegante, Suporta controle, Steam Deck planejado]
 about:
@@ -56,27 +56,29 @@ glance:
 roadmap:
   title: O que vem por aí
   items:
-    - { when: Agora, title: Página da Steam em breve, text: "Estamos preparando a página da loja." }
+    - { when: Agora, title: Lista de desejos na Steam, text: "Acesse a página da Steam e adicione o jogo à sua lista de desejos." }
     - { when: Depois, title: Demo gratuita, text: "Data a ser anunciada." }
     - { when: Mais tarde, title: Lançamento completo, text: "Data a ser anunciada." }
 faq:
   title: Perguntas
   items:
-    - { q: "Tem demo?", a: "Tem uma demo gratuita planejada. A gente avisa assim que a página da Steam estiver no ar." }
+    - { q: "Tem demo?", a: "Tem uma demo gratuita planejada. A gente divulga novidades na página da Steam." }
     - { q: "É só para uma pessoa jogar?", a: "Sim. É um jogo solo, sem cronômetro nem penalidades." }
     - { q: "Linux é suportado?", a: "Sim! ROBOTS EVERYWHERE! vai rodar no Linux e no Windows." }
     - { q: "Funciona com controle?", a: "Sim, controle está nos planos." }
     - { q: "Vocês usam IA generativa?", a: "Usamos ferramentas de auxílio ao código. Todo o resto foi feito por humanos, sem IA generativa." }
     - { q: "Quem fez este jogo?", a: "A Nova Ilha Estúdio, um estúdio pequeno de Florianópolis." }
 cta:
-  title: Pagina da Steam em breve
-  text: "Estamos desenvolvendo o jogo. Siga a gente para acompanhar as novidades e o lançamento na Steam."
-  button: Em breve
+  title: Lista de desejos na Steam
+  text: "Estamos desenvolvendo o jogo. Acesse a página da Steam para acompanhar as novidades e o lançamento."
+  button: Visitar a Steam
 press_line: "Kit de imprensa e criadores:"
 press:
   intro: "Informações, textos e imagens para artigos e vídeos. Precisa de mais alguma coisa? Manda uma mensagem."
   facts: Informações
   about: Sobre o jogo
+  trailer: Trailer
+  visit_steam: Ver na Steam
   download: Baixar o kit de imprensa
 screenshots:
   - { path: "/assets/img/screenshots/level01.png", alt: "Um laboratório iluminado com mesas de trabalho, bancos, equipamentos de esteira e uma barra de inventário", caption: "Primeiros Passos" }
