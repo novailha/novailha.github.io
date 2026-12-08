@@ -1,9 +1,18 @@
 ---
 layout: page
+lang: en
 title: Legal notice
-pt_url: /pt-br/legal-notice/
+en_url: /legal-notice/
 ---
+
 {% assign s = site.data.site %}
 - {{ s.studio }}
 - {{ s.location }}
-{% if s.email != "" %}- {{ s.email }}{% endif %}
+
+--- **LEGAL NOTICE** ---
+
+_Good news:_ You only reached here out of curiosity. 🎉
+
+- This notice exists because the law requires "legal terms" somewhere, even if no one reads them.
+
+**Serious:** If you have questions or want to reach out, [send us an email](mailto:{{ s.email }})! 📧
