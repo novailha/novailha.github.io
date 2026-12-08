@@ -64,7 +64,7 @@ faq:
   items:
     - { q: "Tem demo?", a: "Tem uma demo gratuita planejada. A gente divulga novidades na página da Steam." }
     - { q: "É só para uma pessoa jogar?", a: "Sim. É um jogo solo, sem cronômetro nem penalidades." }
-    - { q: "Linux é suportado?", a: "Sim! ROBOTS EVERYWHERE! vai rodar no Linux e no Windows." }
+    - { q: "Linux é suportado?", a: "Sim! ROBOTS EVERYWHERE! vai rodar no Linux, Steam Deck e Windows." }
     - { q: "Funciona com controle?", a: "Sim, controle está nos planos." }
     - { q: "Vocês usam IA generativa?", a: "Usamos ferramentas de auxílio ao código. Todo o resto foi feito por humanos, sem IA generativa." }
     - { q: "Quem fez este jogo?", a: "A Nova Ilha Estúdio, um estúdio pequeno de Florianópolis." }
