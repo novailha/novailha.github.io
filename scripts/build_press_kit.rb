@@ -55,6 +55,7 @@ class PressKit
       end
       manifest = {
         'archives' => archives,
+        'site_images' => build_site_images(output),
         'assets' => assets,
         'locales' => @locales.to_h { |lang, _| [lang, { 'facts' => facts(lang), 'usage' => usage(lang) }] }
       }
@@ -81,7 +82,8 @@ class PressKit
       missing = expected - rendered
       raise "#{page} is missing download links: #{missing.join(', ')}" unless missing.empty?
 
-      (rendered + manifest.fetch('assets').filter_map { |asset| asset['preview'] }).uniq.each do |url|
+      previews = manifest.fetch('assets').flat_map { |asset| asset.values_at('preview', 'preview_small').compact }
+      (rendered + previews).uniq.each do |url|
         next unless url.start_with?('/')
         raise "#{page} links to missing file #{url}" unless File.file?("_site#{url}")
       end
@@ -237,6 +239,26 @@ class PressKit
     output
   end
 
+  def build_site_images(output)
+    images = @site.fetch('images', {})
+    result = {}
+    if present?(images['hero'])
+      source = local_path(images.fetch('hero'))
+      width = image_command('identify', '-ping', '-format', '%w', source).to_i
+      result['hero'] = [800, 1600].map { |w| [w, width].min }.uniq.map do |w|
+        name = "hero-#{w}.webp"
+        image_command('convert', source, '-resize', "#{w}x", '-strip', '-quality', '72', File.join(output, name))
+        { 'url' => "/#{OUTPUT}/#{name}", 'width' => w }
+      end
+    end
+    if present?(images['key_art'])
+      image_command('convert', local_path(images.fetch('key_art')), '-resize', '1200x630^', '-gravity',
+                    'center', '-extent', '1200x630', '-strip', '-quality', '82', File.join(output, 'social.jpg'))
+      result['key_art'] = "/#{OUTPUT}/social.jpg"
+    end
+    result
+  end
+
   def collect_assets(output)
     ids = []
     @config.fetch('assets').filter_map do |record|
@@ -278,6 +300,7 @@ class PressKit
 
       preview = record['preview']
       preview_file = nil
+      small = {}
       width = height = nil
       raster_logo = category == 'logos' && url.end_with?('.png')
       if (category == 'screenshots' || record['steam_file'] || raster_logo) && !present?(preview)
@@ -285,6 +308,7 @@ class PressKit
         preview_file = File.join(output, "#{id}.webp")
         size = raster_logo ? '640x640>' : '960x540>'
         image_command('convert', asset_path(url, output), '-resize', size, '-strip', '-quality', '82', preview_file)
+        small_width = category == 'screenshots' ? 720 : 320
       elsif category != 'videos' || present?(preview)
         preview = url unless present?(preview)
         preview_file = asset_path(preview, output)
@@ -293,10 +317,16 @@ class PressKit
 
       if preview_file
         width, height = image_command('identify', '-ping', '-format', '%w %h', preview_file).split.map(&:to_i)
+        if small_width && width > small_width
+          name = "#{id}-small.webp"
+          image_command('convert', asset_path(url, output), '-resize', "#{small_width}x", '-strip',
+                        '-quality', '76', File.join(output, name))
+          small = { 'preview_small' => "/#{OUTPUT}/#{name}", 'small_width' => small_width }
+        end
       end
       asset = record.reject { |key, _| key == 'steam_file' }
                     .merge('url' => url, 'external' => external, 'preview' => preview,
-                           'width' => width, 'height' => height)
+                           'width' => width, 'height' => height).merge(small)
       LANGUAGES.each_key do |lang|
         copy = asset.fetch(lang)
         unless present?(copy['title']) && (!preview_file || present?(copy['alt']))

@@ -11,7 +11,7 @@ bundle install
 bundle exec ruby scripts/build_press_kit.rb
 ```
 
-The build generates ZIPs and previews, then checks both press kit pages for broken download links. For a live preview, run `bundle exec ruby scripts/build_press_kit.rb generate` before `bundle exec jekyll serve`. Regenerate after editing press kit data or assets. GitHub Actions deploys the site to Pages on pushes to `master`.
+The build generates ZIPs, responsive gallery and hero images, and a social sharing image, then checks both press kit pages for broken download links. For a live preview, run `bundle exec ruby scripts/build_press_kit.rb generate` before `bundle exec jekyll serve`. Regenerate after editing press kit assets or the hero and key art in `_data/site.yml`. When changing `trailer_id`, update the two WebP poster sizes in `assets/img/`. GitHub Actions deploys the site to Pages on pushes to `master`.
 
 ## Update the press kit
 

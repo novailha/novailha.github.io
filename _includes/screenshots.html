@@ -1,10 +1,14 @@
-{% assign gallery = site.data.press_kit.assets | where: 'home', true %}
+{% assign assets = site.data.press_kit_manifest.assets | default: site.data.press_kit.assets %}
+{% assign gallery = assets | where: 'home', true %}
 <div class="screenshots">
   {% for screenshot in gallery %}
   {% assign copy = screenshot[page.lang] %}
   <figure>
-    <a href="{{ screenshot.path }}">
-      <img src="{{ screenshot.path }}" alt="{{ copy.alt | escape }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
+    <a href="{{ screenshot.path | relative_url }}">
+      <img src="{{ screenshot.preview | default: screenshot.path | relative_url }}" alt="{{ copy.alt | escape }}"
+        {% if screenshot.preview_small %}srcset="{{ screenshot.preview_small | relative_url }} {{ screenshot.small_width }}w, {{ screenshot.preview | relative_url }} {{ screenshot.width }}w"
+        sizes="auto, (max-width: 760px) calc(100vw - 2.5rem), {% if forloop.first %}min(100vw - 2.5rem, 1000px){% else %}min(50vw - 1.875rem, 490px){% endif %}"{% endif %}
+        {% if screenshot.width %}width="{{ screenshot.width }}" height="{{ screenshot.height }}"{% endif %} loading="lazy" decoding="async">
     </a>
     {% if copy.title != "" %}<figcaption>{{ copy.title }}</figcaption>{% endif %}
   </figure>

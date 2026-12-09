@@ -1,0 +1,12 @@
+{% assign video_id = site.data.press_kit.trailer_id %}
+<div class="video">
+  <a class="trailer-play" href="https://www.youtube.com/watch?v={{ video_id }}"
+     data-embed="https://www.youtube-nocookie.com/embed/{{ video_id }}?autoplay=1"
+     aria-label="{{ t.press.play_trailer | escape }} · {{ s.game | escape }}">
+    <img src="/assets/img/trailer.webp" srcset="/assets/img/trailer-small.webp 720w, /assets/img/trailer.webp 960w"
+      sizes="(max-width: 1000px) calc(100vw - 2.5rem), 960px"
+      width="960" height="540" alt="" {% if include.eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+    <span aria-hidden="true">▶</span>
+  </a>
+</div>
+<script defer src="/assets/js/trailer.js"></script>

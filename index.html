@@ -3,7 +3,8 @@ pt_url: /pt-br/
 ---
 {% assign t = site.data[page.lang] %}
 {% assign s = site.data.site %}
-<section class="hero"{% if s.images.hero != "" %} style="--hero:url('{{ s.images.hero }}')"{% endif %}>
+<section class="hero">
+  {% include hero-image.html %}
   <span class="badge">{{ t.hero.badge }}</span>
   <h1>{% if s.images.game_logo != "" %}<img class="logo" src="{{ s.images.game_logo }}" alt="{{ s.game }}">{% else %}{{ s.game }}{% endif %}</h1>
   <p class="tagline">{{ t.hero.tagline }}</p>
@@ -21,14 +22,7 @@ pt_url: /pt-br/
 
 <section id="trailer" class="alt"><div class="wrap trailer">
   <h2>Trailer</h2>
-  <div class="video">
-    <iframe
-      src="https://www.youtube-nocookie.com/embed/Vv07zTTI7N4"
-      title="ROBOTS EVERYWHERE! trailer"
-      loading="lazy"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen></iframe>
-  </div>
+  {% include trailer.html %}
 </div></section>
 
 <section id="about" class="wrap">

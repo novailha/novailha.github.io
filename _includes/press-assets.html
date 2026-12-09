@@ -8,6 +8,8 @@
     <a href="{{ url | escape }}" aria-label="{{ p.open_image }} · {{ details.title | escape }}">
     {% endif %}
       <img{% if asset.transparent_preview %} class="press-preview-transparent{% unless asset.light_preview %} press-preview-dark{% endunless %}"{% elsif asset.light_preview %} class="press-preview-light"{% endif %} src="{{ asset.preview | relative_url | escape }}" alt="{{ details.alt | escape }}"
+        {% if asset.preview_small %}srcset="{{ asset.preview_small | relative_url }} {{ asset.small_width }}w, {{ asset.preview | relative_url }} {{ asset.width }}w"
+        sizes="auto, (max-width: 760px) calc(100vw - 2.5rem), {% if asset.category != 'screenshots' %}320px{% elsif forloop.first %}1000px{% else %}490px{% endif %}"{% endif %}
         width="{{ asset.width }}" height="{{ asset.height }}" loading="lazy" decoding="async">
     {% if asset.category == 'screenshots' %}</a>{% endif %}
     {% endif %}

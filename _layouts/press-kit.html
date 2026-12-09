@@ -4,7 +4,6 @@ layout: default
 {% assign t = site.data[page.lang] %}
 {% assign p = t.press %}
 {% assign s = site.data.site %}
-{% assign kit = site.data.press_kit %}
 {% assign manifest = site.data.press_kit_manifest %}
 {% assign copy = manifest.locales[page.lang] %}
 {% assign screenshots = manifest.assets | where: 'category', 'screenshots' %}
@@ -34,12 +33,7 @@ layout: default
 
   <section aria-labelledby="press-trailer">
     <h2 id="press-trailer">{{ p.trailer }}</h2>
-    <div class="video">
-      <iframe src="https://www.youtube-nocookie.com/embed/{{ kit.trailer_id }}"
-        title="{{ p.trailer | escape }} · {{ s.game | escape }}" loading="lazy"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen></iframe>
-    </div>
+    {% include trailer.html eager=true %}
   </section>
 
   <section aria-labelledby="press-facts">

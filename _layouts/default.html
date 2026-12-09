@@ -15,22 +15,19 @@
   <meta property="og:title" content="{{ title }}">
   <meta property="og:description" content="{{ t.meta.og }}">
   {% if s.images.key_art != "" %}
-  <meta property="og:image" content="{{ s.images.key_art | absolute_url }}">
+  <meta property="og:image" content="{{ site.data.press_kit_manifest.site_images.key_art | default: s.images.key_art | absolute_url }}">
   <meta name="twitter:card" content="summary_large_image">
   {% endif %}
-  <link rel="icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/main.css">
 </head>
 <body>
   <header class="top">
     <a class="brand" href="{{ t.base }}">
-      <img class="studio-icon" src="{% if s.images.studio_logo != "" %}{{ s.images.studio_logo }}{% else %}/android-chrome-192x192.png{% endif %}" alt="" aria-hidden="true">
+      <img class="studio-icon" src="{% if s.images.studio_logo != "" %}{{ s.images.studio_logo }}{% else %}/assets/img/studio-icon.webp{% endif %}" width="40" height="40" alt="">
       <span>{{ s.studio }}</span>
     </a>
     <nav class="language-switch" aria-label="Language">
