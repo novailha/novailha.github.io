@@ -92,3 +92,20 @@ footer nav,footer .social{margin:1rem 0}
 .social{display:flex;justify-content:center;gap:1.1rem}
 .social a{display:inline-flex;margin:0}
 .social svg{width:1.6rem;height:1.6rem;fill:currentColor}
+
+.press-kit{padding-top:2.5rem;overflow-wrap:anywhere}
+.press-kit h1{font-size:clamp(2rem,6vw,4rem)}
+.press-kit section{margin-top:3.25rem}
+.press-kit .lead{max-width:42rem}
+.press-label{color:var(--bright);font-weight:700;margin:0 0 .5rem}
+.press-actions{display:flex;flex-wrap:wrap;gap:1.2rem .85rem}
+.press-meta{font-size:.9rem;margin-top:1.25rem}
+.press-kit .screenshots img{aspect-ratio:auto;height:auto}
+.press-kit figcaption{opacity:1}
+.press-kit figcaption a{display:inline-block;margin-left:.4rem}
+.press-kit :focus-visible{outline:3px solid var(--bright);outline-offset:4px}
+.press-artwork{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.25rem}
+.press-artwork figure{margin:0;padding:1rem;background:var(--navy);border:1px solid var(--line);border-radius:18px}
+.press-artwork img{display:block;max-height:18rem;object-fit:contain;background:#103744}
+.press-artwork figcaption{margin-top:.75rem}
+@media(prefers-reduced-motion:reduce){.press-kit .btn{transition:none}}

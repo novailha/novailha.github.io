@@ -1,0 +1,106 @@
+---
+layout: default
+---
+{% assign t = site.data[page.lang] %}
+{% assign p = t.press %}
+{% assign s = site.data.site %}
+{% assign kit = site.data.press_kit %}
+{% assign manifest = site.data.press_kit_manifest %}
+{% assign copy = manifest.locales[page.lang] %}
+{% assign screenshots = manifest.assets | where: 'category', 'screenshots' %}
+{% assign videos = manifest.assets | where: 'category', 'videos' %}
+{% assign artwork = manifest.assets | where_exp: 'asset', "asset.category == 'logos' or asset.category == 'key_art' or asset.category == 'steam_assets'" %}
+{% assign studio_steam = s.socials | where: 'name', 'Steam' | first %}
+
+<div class="wrap press-kit">
+  <header>
+    <p class="press-label">{{ page.title }}</p>
+    <h1>{{ s.game }}</h1>
+    <p class="lead">{{ p.short | replace: '%game%', s.game }}</p>
+    <div class="press-actions">
+      {% include press-download.html archive=manifest.archives.press label=p.download %}
+      {% include press-download.html archive=manifest.archives.video label=p.download_video %}
+      <a class="btn ghost" href="{{ s.steam_url }}">{{ t.hero.wishlist }}</a>
+    </div>
+    {% if manifest.archives.press.updated %}
+    <p class="press-meta">{{ p.updated }} <time datetime="{{ manifest.archives.press.updated }}">
+      {% if page.lang == 'pt-BR' %}{{ manifest.archives.press.updated | date: '%d/%m/%Y' }}
+      {% else %}{{ manifest.archives.press.updated | date: '%b %-d, %Y' }}{% endif %}
+    </time></p>
+    {% endif %}
+  </header>
+
+  <section aria-labelledby="press-trailer">
+    <h2 id="press-trailer">{{ p.trailer }}</h2>
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/{{ kit.trailer_id }}"
+        title="{{ p.trailer | escape }} · {{ s.game | escape }}" loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section aria-labelledby="press-facts">
+    <h2 id="press-facts">{{ p.facts }}</h2>
+    <div class="glance-grid">
+      {% for fact in copy.facts %}
+      <dl class="glance-item">
+        <dt>{{ fact.label | escape }}</dt>
+        <dd>{% if fact.url %}<a href="{{ fact.url | escape }}">{{ fact.value | escape }}</a>{% else %}{{ fact.value | escape }}{% endif %}</dd>
+      </dl>
+      {% endfor %}
+    </div>
+    <p>{{ p.languages }}</p>
+  </section>
+
+  <section aria-labelledby="press-about">
+    <h2 id="press-about">{{ p.about }}</h2>
+    <p>{{ p.medium }}</p>
+    <p>{{ t.about.text }}</p>
+  </section>
+
+  <section aria-labelledby="press-features">
+    <h2 id="press-features">{{ p.features_title }}</h2>
+    <ul>{% for feature in p.features %}<li>{{ feature }}</li>{% endfor %}</ul>
+  </section>
+
+  {% if screenshots.size > 0 %}
+  <section aria-labelledby="press-screenshots">
+    <h2 id="press-screenshots">{{ p.screenshots }}</h2>
+    {% include press-download.html archive=manifest.archives.screenshots label=p.download_screenshots %}
+    {% include press-assets.html assets=screenshots class='screenshots' %}
+  </section>
+  {% endif %}
+
+  {% if artwork.size > 0 %}
+  <section aria-labelledby="press-artwork">
+    <h2 id="press-artwork">{{ p.artwork }}</h2>
+    {% include press-assets.html assets=artwork class='press-artwork' %}
+  </section>
+  {% endif %}
+
+  {% if videos.size > 0 or manifest.archives.video %}
+  <section aria-labelledby="press-videos">
+    <h2 id="press-videos">{{ p.videos }}</h2>
+    {% include press-download.html archive=manifest.archives.video label=p.download_video %}
+    {% include press-assets.html assets=videos class='press-artwork' %}
+  </section>
+  {% endif %}
+
+  <section aria-labelledby="press-studio">
+    <h2 id="press-studio">{{ p.studio_title }}</h2>
+    <p>{{ p.studio | replace: '%studio%', s.studio }}</p>
+    {% if studio_steam %}<p><a href="{{ studio_steam.url }}">{{ p.studio_steam }}</a></p>{% endif %}
+  </section>
+
+  <section aria-labelledby="press-contact">
+    <h2 id="press-contact">{{ p.contact }}</h2>
+    <p>{{ p.contact_text }}</p>
+    <p><a href="mailto:{{ s.email }}">{{ s.email }}</a> · <a href="{{ t.base | append: 'contact/' | relative_url }}">{{ t.nav.contact }}</a></p>
+  </section>
+
+  <section aria-labelledby="press-usage">
+    <h2 id="press-usage">{{ p.media_usage }}</h2>
+    {% for paragraph in copy.usage %}<p>{{ paragraph | escape }}</p>{% endfor %}
+  </section>
+</div>

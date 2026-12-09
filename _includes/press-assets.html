@@ -1,0 +1,22 @@
+<div class="{{ include.class }}">
+  {% for asset in include.assets %}
+  {% assign details = asset[page.lang] %}
+  {% if asset.external %}{% assign url = asset.url %}{% else %}{% assign url = asset.url | relative_url %}{% endif %}
+  <figure>
+    {% if asset.preview %}
+    {% if asset.category == 'screenshots' %}
+    <a href="{{ url | escape }}" aria-label="{{ p.open_image }} · {{ details.title | escape }}">
+    {% endif %}
+      <img src="{{ asset.preview | relative_url | escape }}" alt="{{ details.alt | escape }}"
+        width="{{ asset.width }}" height="{{ asset.height }}" loading="lazy" decoding="async">
+    {% if asset.category == 'screenshots' %}</a>{% endif %}
+    {% endif %}
+    <figcaption>
+      <strong>{{ details.title | escape }}</strong>
+      {% if details.description %}<p>{{ details.description | escape }}</p>{% endif %}
+      <a data-press-download href="{{ url | escape }}"{% unless asset.external %} download="{{ asset.archive_name | default: '' | escape }}"{% endunless %}
+        aria-label="{{ p.download_asset }} · {{ details.title | escape }}">{{ p.download_asset }}</a>
+    </figcaption>
+  </figure>
+  {% endfor %}
+</div>

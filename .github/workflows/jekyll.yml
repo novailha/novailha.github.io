@@ -33,6 +33,19 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Read the Steam artwork revision
+        id: steam-assets
+        run: |
+          revision=$(cat .github/steam-assets-revision)
+          [[ "$revision" =~ ^[0-9a-f]{40}$ ]]
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+      - name: Checkout shared Steam artwork
+        uses: actions/checkout@v4
+        with:
+          repository: novailha/robots-everywhere-steam-assets
+          ref: ${{ steps.steam-assets.outputs.revision }}
+          path: _steam-assets
+          persist-credentials: false
       - name: Setup Ruby
         # https://github.com/ruby/setup-ruby/releases/tag/v1.207.0
         uses: ruby/setup-ruby@4a9ddd6f338a97768b8006bf671dfbad383215f4
@@ -43,9 +56,11 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
-      - name: Build with Jekyll
+      - name: Install media build tools
+        run: sudo apt-get install -y imagemagick zip
+      - name: Build Jekyll site and validate press kit
         # Outputs to the './_site' directory by default
-        run: bundle exec jekyll build --baseurl ""
+        run: bundle exec ruby scripts/build_press_kit.rb
         env:
           JEKYLL_ENV: production
       - name: Upload artifact

@@ -52,7 +52,7 @@ glance:
     - { k: Languages, v: "To be announced" }
     - { k: Release, v: "Date to be announced" }
     - { k: Editions, v: "Deluxe Edition planned, with digital artbook and soundtrack" }
-    - { k: Studio, v: "Nova Ilha Estúdio, Florianópolis, Brazil" }
+    - { id: studio, k: Studio, v: "Nova Ilha Estúdio, Florianópolis, Brazil" }
 roadmap:
   title: What's next
   items:
@@ -73,13 +73,6 @@ cta:
   text: "The game is in development. Follow its Steam page for updates and launch news."
   button: Visit Steam
 press_line: "Press Kit and creators:"
-press:
-  intro: "Facts, texts and images for articles and videos. Need something else? Write to us."
-  facts: Facts
-  about: About the game
-  trailer: Trailer
-  visit_steam: Visit on Steam
-  download: Download the press kit
 contact:
   email: Email for our reply
   topic: What is it about?
@@ -100,17 +93,48 @@ newsletter:
   country_error: Please choose a country code
   invalid: The information provided is invalid. Please review the field format and try again.
   required: This field cannot be left blank.
-screenshots:
-  - { path: "/assets/img/screenshots/level01.png", alt: "A bright laboratory with worktables, stools, conveyor equipment, and an inventory bar", caption: "First Steps" }
-  - { path: "/assets/img/screenshots/level02.png", alt: "An isometric factory with conveyor belts, solar panels, crates, and a delivery truck", caption: "Production" }
-  - { path: "/assets/img/screenshots/level03_rooftop.png", alt: "A rooftop park with buildings, trees, benches, people, and recycling equipment", caption: "Rooftop" }
-  - { path: "/assets/img/screenshots/level03_extra_hint.png", alt: "A rooftop level in hint mode with highlighted search areas and an extra-hint panel", caption: "Hint mode" }
-  - { path: "/assets/img/screenshots/level03_no_hud.png", alt: "A rooftop street scene with buildings, trees, benches, a truck, and no game interface", caption: "Exploration mode" }
-press_screenshots:
-  - { path: "/assets/img/screenshots/level01.png", alt: "A bright laboratory with worktables, stools, conveyor equipment, and an inventory bar", caption: "First Steps" }
-  - { path: "/assets/img/screenshots/level02.png", alt: "An isometric factory with conveyor belts, solar panels, crates, and a delivery truck", caption: "Production" }
-  - { path: "/assets/img/screenshots/level03_rooftop.png", alt: "A rooftop park with buildings, trees, benches, people, and recycling equipment", caption: "Rooftop" }
-  - { path: "/assets/img/screenshots/level03_extra_hint.png", alt: "A rooftop level in hint mode with highlighted search areas and an extra-hint panel", caption: "Hint mode" }
-  - { path: "/assets/img/screenshots/level03_no_hud.png", alt: "A rooftop street scene with buildings, trees, benches, a truck, and no game interface", caption: "Exploration mode" }
-  - { path: "/assets/img/screenshots/main_menu.png", alt: "The ROBOTS EVERYWHERE! main menu over a green, plant-filled city", caption: "Main menu" }
-  - { path: "/assets/img/screenshots/level_select.png", alt: "The stage selection menu with progress and achievements for six stages", caption: "Level select" }
+press:
+  short: "%game% is a hidden-object game set across different eras of a world increasingly inhabited by robots."
+  medium: "Search detailed scenes for hidden objects and follow the changes in everyday life as robots take on more of the work. Explore five levels across more than a century and see how humanity slowly disappears without war or catastrophe."
+  facts: Game factsheet
+  title_label: Game
+  developer: Developer
+  price_label: Price
+  publisher: Publisher
+  website: Official website
+  steam: Steam store
+  email: Press email
+  demo: Demo
+  demo_status: "A free demo is planned. There is no public demo yet."
+  languages: "Game language support is listed separately from the languages used on the Steam store page."
+  about: About the game
+  features_title: Key features
+  features:
+    - Find hidden objects in detailed solarpunk environments.
+    - Play five levels spanning more than a century, from the 2020s to the 2130s.
+    - Follow a story about automation and the changing role of humanity.
+    - Play at your own pace with two-step hints and an exploration mode.
+    - Play solo on Windows or Linux.
+  trailer: Announcement trailer
+  download: Download press kit
+  download_video: Download video kit
+  download_screenshots: Download all screenshots
+  download_asset: Download
+  open_image: Open full-size image
+  updated: Updated
+  screenshots: Screenshots
+  artwork: Logos and artwork
+  videos: Downloadable videos
+  studio_title: About the studio
+  studio: "%studio% is a small game studio based in Florianópolis, Brazil."
+  studio_steam: Studio on Steam
+  contact: Press and creator contact
+  contact_text: "For interviews, coverage, creator inquiries or additional assets, email us or use the contact form."
+  media_usage: Media usage permissions
+  usage_pending: "For permission to reuse these assets, please contact %studio% at %email%."
+  usage:
+    - "All media assets in this kit may be used for editorial coverage, reviews, previews, livestreams, videos, thumbnails and social media content related to %game%, including monetized content."
+    - "Please credit %game% and %studio% where reasonably possible."
+    - "For additional assets, interviews or other licensing inquiries, please contact us at %email%."
+  readme: "This kit contains game information in English and Brazilian Portuguese. See MEDIA-USAGE.txt for media usage information."
+  video_readme: "This kit contains video assets for %game%. See MEDIA-USAGE.txt for media usage information."

@@ -1,0 +1,191 @@
+# Bump updated when changing the contents of the downloadable press kit.
+updated: '2026-12-09'
+trailer_id: Vv07zTTI7N4
+# Enable only after the studio approves both translations in the locale files.
+media_usage_approved: false
+# Published ZIP on external storage. Leave blank until the ZIP is available.
+video_kit:
+  url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.0.0/robots-everywhere-video-kit.zip
+  size_mb: '45.8'
+assets:
+- id: first-steps
+  category: screenshots
+  path: "/assets/img/screenshots/level01.png"
+  archive_name: first-steps.png
+  required: true
+  home: true
+  en:
+    title: First Steps
+    alt: A bright laboratory with worktables, stools, conveyor equipment, and an inventory
+      bar
+  pt-BR:
+    title: Primeiros Passos
+    alt: Um laboratório iluminado com mesas de trabalho, bancos, equipamentos de esteira
+      e uma barra de inventário
+- id: production
+  category: screenshots
+  path: "/assets/img/screenshots/level02.png"
+  archive_name: production.png
+  required: true
+  home: true
+  en:
+    title: Production
+    alt: An isometric factory with conveyor belts, solar panels, crates, and a delivery
+      truck
+  pt-BR:
+    title: Produção
+    alt: Uma fábrica em perspectiva isométrica com esteiras, painéis solares, caixas
+      e um caminhão de entrega
+- id: rooftop
+  category: screenshots
+  path: "/assets/img/screenshots/level03_rooftop.png"
+  archive_name: rooftop.png
+  required: true
+  home: true
+  en:
+    title: Rooftop
+    alt: A rooftop park with buildings, trees, benches, people, and recycling equipment
+  pt-BR:
+    title: Terraço
+    alt: Um parque no terraço com prédios, árvores, bancos, pessoas e equipamentos
+      de reciclagem
+- id: rooftop-hint-mode
+  category: screenshots
+  path: "/assets/img/screenshots/level03_extra_hint.png"
+  archive_name: rooftop-hint-mode.png
+  required: true
+  home: true
+  en:
+    title: Hint mode
+    alt: A rooftop level in hint mode with highlighted search areas and an extra-hint
+      panel
+  pt-BR:
+    title: Modo dica
+    alt: Um nível no terraço em modo dica, com áreas destacadas e um painel de dicas
+      extras
+- id: rooftop-exploration-mode
+  category: screenshots
+  path: "/assets/img/screenshots/level03_no_hud.png"
+  archive_name: rooftop-exploration-mode.png
+  required: true
+  home: true
+  en:
+    title: Exploration mode
+    alt: A rooftop street scene with buildings, trees, benches, a truck, and no game
+      interface
+  pt-BR:
+    title: Modo exploração
+    alt: Uma rua no terraço com prédios, árvores, bancos, um caminhão e sem interface
+      do jogo
+- id: main-menu
+  category: screenshots
+  path: "/assets/img/screenshots/main_menu.png"
+  archive_name: main-menu.png
+  required: true
+  home: false
+  en:
+    title: Main menu
+    alt: The ROBOTS EVERYWHERE! main menu over a green, plant-filled city
+  pt-BR:
+    title: Menu principal
+    alt: O menu principal de ROBOTS EVERYWHERE! sobre uma cidade verde cheia de plantas
+- id: level-select
+  category: screenshots
+  path: "/assets/img/screenshots/level_select.png"
+  archive_name: level-select.png
+  required: true
+  home: false
+  en:
+    title: Level select
+    alt: The stage selection menu with progress and achievements
+  pt-BR:
+    title: Seleção de fases
+    alt: O menu de seleção de fases com progresso e conquistas
+- id: studio-logo
+  category: logos
+  path: "/android-chrome-512x512.png"
+  archive_name: studio-logo.png
+  en:
+    title: Nova Ilha Estúdio logo
+    alt: Geometric island mark in green and teal
+  pt-BR:
+    title: Logo da Nova Ilha Estúdio
+    alt: Símbolo geométrico da ilha em tons de verde
+- id: steam-header-capsule
+  category: steam_assets
+  steam_file: HeaderCapsule.png
+  archive_name: header-capsule.png
+  en:
+    title: Steam header capsule
+    alt: The game logo and three cartoon robots against a wooded backdrop
+  pt-BR:
+    title: Cápsula de cabeçalho da Steam
+    alt: Logo do jogo e três robôs ilustrados em meio a árvores
+- id: steam-main-capsule
+  category: steam_assets
+  steam_file: MainCapsule.png
+  archive_name: main-capsule.png
+  en:
+    title: Steam main capsule
+    alt: Landscape artwork with the game logo and black, blue and green robots
+  pt-BR:
+    title: Cápsula principal da Steam
+    alt: Arte horizontal com o logo do jogo e robôs nas cores preta, azul e verde
+- id: steam-vertical-capsule
+  category: steam_assets
+  steam_file: VerticalCapsule.png
+  archive_name: vertical-capsule.png
+  en:
+    title: Steam vertical capsule
+    alt: Portrait artwork with the game logo over three robots among trees
+  pt-BR:
+    title: Cápsula vertical da Steam
+    alt: Arte vertical com o logo do jogo acima de três robôs em meio a árvores
+- id: steam-library-hero
+  category: steam_assets
+  steam_file: LibraryHero.png
+  archive_name: library-hero.png
+  en:
+    title: Steam library hero
+    alt: Panoramic view of two robots beside the tracks in a solarpunk city
+  pt-BR:
+    title: Destaque da biblioteca Steam
+    alt: Vista panorâmica de dois robôs ao lado dos trilhos de uma cidade solarpunk
+- id: announcement-trailer
+  category: videos
+  external_url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.0.0/announcement-trailer-1080p.mp4
+  archive_name: announcement-trailer-1080p.mp4
+  en:
+    title: Announcement trailer (1080p)
+  pt-BR:
+    title: Trailer de anúncio (1080p)
+- id: object-discovery
+  category: videos
+  external_url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.0.0/object-discovery.mp4
+  archive_name: object-discovery.mp4
+  en:
+    title: Object discovery
+    description: Alpha gameplay showing a hidden object behind a door.
+  pt-BR:
+    title: Descoberta de objeto
+    description: Trecho da versão alfa que mostra um objeto escondido atrás de uma porta.
+- id: hint-mode-gameplay
+  category: videos
+  external_url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.0.0/hint-mode-gameplay.mp4
+  archive_name: hint-mode-gameplay.mp4
+  en:
+    title: Hint mode gameplay
+    description: Alpha gameplay showing how a hint highlights a search area.
+  pt-BR:
+    title: Jogabilidade com o modo dica
+    description: Trecho da versão alfa que mostra como uma dica destaca uma área de busca.
+- id: city-promo-clip
+  category: videos
+  external_url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.0.0/city-promo-clip.mp4
+  archive_name: city-promo-clip.mp4
+  en:
+    title: City promo clip
+    description: Short landscape clip of the city with the game logo and tagline.
+  pt-BR:
+    title: Clipe promocional da cidade
+    description: Clipe curto em formato horizontal com a cidade, o logotipo e o slogan do jogo.

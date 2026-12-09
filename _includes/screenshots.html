@@ -1,11 +1,12 @@
-{% assign gallery = include.items | default: t.screenshots %}
+{% assign gallery = site.data.press_kit.assets | where: 'home', true %}
 <div class="screenshots">
   {% for screenshot in gallery %}
+  {% assign copy = screenshot[page.lang] %}
   <figure>
     <a href="{{ screenshot.path }}">
-      <img src="{{ screenshot.path }}" alt="{{ screenshot.alt }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
+      <img src="{{ screenshot.path }}" alt="{{ copy.alt | escape }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
     </a>
-    {% if screenshot.caption != "" %}<figcaption>{{ screenshot.caption }}</figcaption>{% endif %}
+    {% if copy.title != "" %}<figcaption>{{ copy.title }}</figcaption>{% endif %}
   </figure>
   {% endfor %}
 </div>

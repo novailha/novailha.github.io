@@ -1,0 +1,6 @@
+{% if include.archive.url %}
+{% assign url = include.archive.url %}
+<a class="btn" data-press-download href="{% if include.archive.external %}{{ url | escape }}{% else %}{{ url | relative_url }}{% endif %}"{% unless include.archive.external %} download{% endunless %}>
+  {{ include.label }} (ZIP{% if include.archive.size_mb %}, {% if page.lang == 'pt-BR' %}{{ include.archive.size_mb | replace: '.', ',' }}{% else %}{{ include.archive.size_mb }}{% endif %} MB{% endif %})
+</a>
+{% endif %}

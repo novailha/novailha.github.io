@@ -1,27 +1,6 @@
 ---
-layout: page
+layout: press-kit
 lang: pt-BR
 title: Kit de imprensa
 en_url: /press-kit/
 ---
-{% assign t = site.data[page.lang] %}
-{% assign s = site.data.site %}
-<p>{{ t.press.intro }}</p>
-<h2>{{ t.press.trailer }}</h2>
-<div class="video">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/Vv07zTTI7N4"
-    title="Trailer de ROBOTS EVERYWHERE!"
-    loading="lazy"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen></iframe>
-</div>
-<p><a class="btn" href="{{ s.steam_url }}">{{ t.press.visit_steam }}</a></p>
-<h2>{{ t.press.facts }}</h2>
-{% include glance.html %}
-<h2>{{ t.press.about }}</h2>
-<p>{{ t.about.text }}</p>
-<h2>Imagens do jogo</h2>
-{% include screenshots.html items=t.press_screenshots %}
-{% if s.press_kit_url != "" %}<p><a class="btn" href="{{ s.press_kit_url }}" download>{{ t.press.download }}</a></p>{% endif %}
-{% if s.email != "" %}<p><a href="mailto:{{ s.email }}">{{ s.email }}</a></p>{% endif %}

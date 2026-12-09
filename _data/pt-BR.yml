@@ -52,7 +52,7 @@ glance:
     - { k: Idiomas, v: "A ser anunciado" }
     - { k: Lançamento, v: "Data a ser anunciada" }
     - { k: Edições, v: "Edição Deluxe planejada, com artbook digital e trilha sonora" }
-    - { k: Estúdio, v: "Nova Ilha Estúdio, Florianópolis, Brasil" }
+    - { id: studio, k: Estúdio, v: "Nova Ilha Estúdio, Florianópolis, Brasil" }
 roadmap:
   title: O que vem por aí
   items:
@@ -73,27 +73,6 @@ cta:
   text: "Estamos desenvolvendo o jogo. Acesse a página da Steam para acompanhar as novidades e o lançamento."
   button: Visitar a Steam
 press_line: "Kit de imprensa e criadores:"
-press:
-  intro: "Informações, textos e imagens para artigos e vídeos. Precisa de mais alguma coisa? Manda uma mensagem."
-  facts: Informações
-  about: Sobre o jogo
-  trailer: Trailer
-  visit_steam: Ver na Steam
-  download: Baixar o kit de imprensa
-screenshots:
-  - { path: "/assets/img/screenshots/level01.png", alt: "Um laboratório iluminado com mesas de trabalho, bancos, equipamentos de esteira e uma barra de inventário", caption: "Primeiros Passos" }
-  - { path: "/assets/img/screenshots/level02.png", alt: "Uma fábrica em perspectiva isométrica com esteiras, painéis solares, caixas e um caminhão de entrega", caption: "Produção" }
-  - { path: "/assets/img/screenshots/level03_rooftop.png", alt: "Um parque no terraço com prédios, árvores, bancos, pessoas e equipamentos de reciclagem", caption: "Terraço" }
-  - { path: "/assets/img/screenshots/level03_extra_hint.png", alt: "Um nível no terraço em modo dica, com áreas destacadas e um painel de dicas extras", caption: "Modo dica" }
-  - { path: "/assets/img/screenshots/level03_no_hud.png", alt: "Uma rua no terraço com prédios, árvores, bancos, um caminhão e sem interface do jogo", caption: "Modo exploração" }
-press_screenshots:
-  - { path: "/assets/img/screenshots/level01.png", alt: "Um laboratório iluminado com mesas de trabalho, bancos, equipamentos de esteira e uma barra de inventário", caption: "Primeiros Passos" }
-  - { path: "/assets/img/screenshots/level02.png", alt: "Uma fábrica em perspectiva isométrica com esteiras, painéis solares, caixas e um caminhão de entrega", caption: "Produção" }
-  - { path: "/assets/img/screenshots/level03_rooftop.png", alt: "Um parque no terraço com prédios, árvores, bancos, pessoas e equipamentos de reciclagem", caption: "Terraço" }
-  - { path: "/assets/img/screenshots/level03_extra_hint.png", alt: "Um nível no terraço em modo dica, com áreas destacadas e um painel de dicas extras", caption: "Modo dica" }
-  - { path: "/assets/img/screenshots/level03_no_hud.png", alt: "Uma rua no terraço com prédios, árvores, bancos, um caminhão e sem interface do jogo", caption: "Modo exploração" }
-  - { path: "/assets/img/screenshots/main_menu.png", alt: "O menu principal de ROBOTS EVERYWHERE! sobre uma cidade verde cheia de plantas", caption: "Menu principal" }
-  - { path: "/assets/img/screenshots/level_select.png", alt: "O menu de seleção de fases com progresso e conquistas de seis fases", caption: "Seleção de fases" }
 contact:
   email: Seu email
   topic: Qual é o assunto?
@@ -114,3 +93,48 @@ newsletter:
   country_error: Selecione um código de país
   invalid: As informações fornecidas são inválidas. Revise o formato dos campos e tente novamente.
   required: Este campo não pode ficar vazio.
+press:
+  short: "%game% é um jogo de objetos ocultos que atravessa diferentes épocas de um mundo cada vez mais habitado por robôs."
+  medium: "Procure objetos escondidos em cenários cheios de detalhes e acompanhe as mudanças no dia a dia à medida que os robôs assumem mais tarefas. Explore cinco fases ao longo de mais de um século e veja a humanidade desaparecer aos poucos, sem guerra nem catástrofe."
+  facts: Ficha técnica
+  title_label: Jogo
+  developer: Desenvolvimento
+  price_label: Preço
+  publisher: Publicação
+  website: Site oficial
+  steam: Loja Steam
+  email: E-mail para imprensa
+  demo: Demo
+  demo_status: "Uma demo gratuita está nos planos. Ainda não há uma demo pública."
+  languages: "Os idiomas disponíveis no jogo são informados separadamente dos idiomas da página na Steam."
+  about: Sobre o jogo
+  features_title: Destaques
+  features:
+    - Encontre objetos escondidos em cenários solarpunk cheios de detalhes.
+    - Jogue cinco fases que atravessam mais de um século, da década de 2020 à de 2130.
+    - Acompanhe uma história sobre automação e a mudança do papel das pessoas na sociedade.
+    - Jogue no seu ritmo, com dicas em duas etapas e um modo de exploração.
+    - Jogue solo no Windows ou no Linux.
+  trailer: Trailer de anúncio
+  download: Baixar kit de imprensa
+  download_video: Baixar kit de vídeo
+  download_screenshots: Baixar todas as capturas de tela
+  download_asset: Baixar
+  open_image: Abrir imagem em tamanho real
+  updated: Atualizado em
+  screenshots: Capturas de tela
+  artwork: Logos e materiais gráficos
+  videos: Vídeos para download
+  studio_title: Sobre o estúdio
+  studio: "A %studio% é um pequeno estúdio de jogos de Florianópolis, Brasil."
+  studio_steam: Estúdio na Steam
+  contact: Contato para imprensa e criadores
+  contact_text: "Para entrevistas, matérias, conteúdo ou materiais adicionais, fale com a gente por e-mail ou pelo formulário de contato."
+  media_usage: Permissões de uso
+  usage_pending: "Para solicitar permissão de uso destes materiais, entre em contato com a %studio% pelo e-mail %email%."
+  usage:
+    - "Todos os materiais deste kit podem ser usados em matérias, análises, prévias, transmissões ao vivo, vídeos, miniaturas e publicações em redes sociais sobre %game%, inclusive em conteúdo monetizado."
+    - "Sempre que possível, dê os créditos a %game% e à %studio%."
+    - "Para solicitar materiais adicionais, marcar entrevistas ou tirar dúvidas sobre licenciamento, escreva para %email%."
+  readme: "Este kit reúne informações sobre o jogo em inglês e português do Brasil. Consulte MEDIA-USAGE.txt para saber como solicitar ou usar os materiais."
+  video_readme: "Este kit reúne materiais em vídeo de %game%. Consulte MEDIA-USAGE.txt para saber como solicitar ou usar os materiais."

@@ -4,3 +4,7 @@ _site
 .jekyll-cache
 Gemfile.lock
 vendor
+/_data/press_kit_manifest.json
+/assets/press/generated/
+/_steam-assets/
+/assets/videos/
