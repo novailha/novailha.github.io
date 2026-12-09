@@ -123,7 +123,8 @@ press:
   open_image: Abrir imagem em tamanho real
   updated: Atualizado em
   screenshots: Capturas de tela
-  artwork: Logos e materiais gráficos
+  game_artwork: Logo do jogo e artes da Steam
+  studio_logos: Logos do estúdio
   videos: Vídeos para download
   studio_title: Sobre o estúdio
   studio: "A %studio% é um pequeno estúdio de jogos de Florianópolis, Brasil."

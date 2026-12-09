@@ -13,6 +13,8 @@ The press kit uses [the asset configuration](_data/press_kit.yml) as its invento
 
 Keep original resolutions for screenshots and storefront artwork. For oversized logo exports, use an optimized PNG that retains transparency and sharp edges. The build creates smaller previews for PNG logos. Set `light_preview: true` for artwork that needs a light preview background. Add only files cleared for public distribution.
 
+Set `brand: studio` on studio logos so they appear in the studio section. Game logos, key art, and storefront artwork appear in the game section by default.
+
 ## Video
 
 Use MP4 with H.264. Export trailers and gameplay at 1080p or higher when available. Export portrait clips at 1080 × 1920. For reusable gameplay footage, keep game audio and avoid commentary, captions, and promotional overlays.

@@ -123,7 +123,8 @@ press:
   open_image: Open full-size image
   updated: Updated
   screenshots: Screenshots
-  artwork: Logos and artwork
+  game_artwork: Game logo and Steam artwork
+  studio_logos: Studio logos
   videos: Downloadable videos
   studio_title: About the studio
   studio: "%studio% is a small game studio based in Florianópolis, Brazil."

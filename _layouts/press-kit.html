@@ -10,6 +10,8 @@ layout: default
 {% assign screenshots = manifest.assets | where: 'category', 'screenshots' %}
 {% assign videos = manifest.assets | where: 'category', 'videos' %}
 {% assign artwork = manifest.assets | where_exp: 'asset', "asset.category == 'logos' or asset.category == 'key_art' or asset.category == 'steam_assets'" %}
+{% assign game_artwork = artwork | where_exp: 'asset', "asset.brand != 'studio'" %}
+{% assign studio_artwork = artwork | where: 'brand', 'studio' %}
 {% assign studio_steam = s.socials | where: 'name', 'Steam' | first %}
 
 <div class="wrap press-kit">
@@ -72,10 +74,17 @@ layout: default
   </section>
   {% endif %}
 
-  {% if artwork.size > 0 %}
+  {% if game_artwork.size > 0 %}
   <section aria-labelledby="press-artwork">
-    <h2 id="press-artwork">{{ p.artwork }}</h2>
-    {% include press-assets.html assets=artwork class='press-artwork' %}
+    <h2 id="press-artwork">{{ p.game_artwork }}</h2>
+    {% include press-assets.html assets=game_artwork class='press-artwork' %}
+  </section>
+  {% endif %}
+
+  {% if studio_artwork.size > 0 %}
+  <section aria-labelledby="press-studio-logos">
+    <h2 id="press-studio-logos">{{ p.studio_logos }}</h2>
+    {% include press-assets.html assets=studio_artwork class='press-artwork' %}
   </section>
   {% endif %}
 

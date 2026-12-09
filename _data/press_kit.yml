@@ -113,6 +113,7 @@ assets:
     alt: Título ROBOTS EVERYWHERE! em verde com contorno branco e folhas nas laterais
 - id: studio-logo-color
   category: logos
+  brand: studio
   path: "/assets/img/press/logos/studio-logo-color.png"
   archive_name: studio-logo-color.png
   required: true
@@ -125,6 +126,7 @@ assets:
     alt: Símbolo colorido da ilha e nome Nova Ilha Estúdio sobre fundo transparente
 - id: studio-mark-color
   category: logos
+  brand: studio
   path: "/assets/img/press/logos/studio-mark-color.png"
   archive_name: studio-mark-color.png
   required: true
@@ -137,6 +139,7 @@ assets:
     alt: Símbolo geométrico da ilha em verde com contorno branco
 - id: studio-mark-white
   category: logos
+  brand: studio
   path: "/assets/img/press/logos/studio-mark-white.png"
   archive_name: studio-mark-white.png
   required: true
@@ -148,6 +151,7 @@ assets:
     alt: Símbolo branco da ilha sobre fundo transparente
 - id: studio-mark-black
   category: logos
+  brand: studio
   path: "/assets/img/press/logos/studio-mark-black.png"
   archive_name: studio-mark-black.png
   required: true
@@ -160,6 +164,7 @@ assets:
     alt: Símbolo preto da ilha sobre fundo transparente
 - id: studio-mark-white-svg
   category: logos
+  brand: studio
   path: "/assets/img/press/logos/studio-mark-white.svg"
   preview: "/assets/img/press/logos/studio-mark-white.png"
   archive_name: studio-mark-white.svg
@@ -172,6 +177,7 @@ assets:
     alt: Símbolo branco da ilha sobre fundo transparente
 - id: studio-logo-color-on-white
   category: logos
+  brand: studio
   path: "/assets/img/press/logos/studio-logo-color-on-white.png"
   archive_name: studio-logo-color-on-white.png
   required: true
@@ -183,6 +189,7 @@ assets:
     alt: Símbolo colorido da ilha e nome Nova Ilha Estúdio sobre fundo branco
 - id: studio-logo-color-on-black
   category: logos
+  brand: studio
   path: "/assets/img/press/logos/studio-logo-color-on-black.png"
   archive_name: studio-logo-color-on-black.png
   required: true
@@ -194,6 +201,7 @@ assets:
     alt: Símbolo colorido da ilha e nome Nova Ilha Estúdio sobre fundo preto
 - id: studio-logo-black-on-white
   category: logos
+  brand: studio
   path: "/assets/img/press/logos/studio-logo-black-on-white.png"
   archive_name: studio-logo-black-on-white.png
   required: true
@@ -205,6 +213,7 @@ assets:
     alt: Símbolo preto da ilha e nome Nova Ilha Estúdio sobre fundo branco
 - id: studio-logo-white-on-black
   category: logos
+  brand: studio
   path: "/assets/img/press/logos/studio-logo-white-on-black.png"
   archive_name: studio-logo-white-on-black.png
   required: true
@@ -216,6 +225,7 @@ assets:
     alt: Símbolo branco da ilha e nome Nova Ilha Estúdio sobre fundo preto
 - id: studio-mark-color-on-white
   category: logos
+  brand: studio
   path: "/assets/img/press/logos/studio-mark-color-on-white.png"
   archive_name: studio-mark-color-on-white.png
   required: true
@@ -227,6 +237,7 @@ assets:
     alt: Símbolo colorido da ilha sobre fundo branco
 - id: studio-mark-black-on-white
   category: logos
+  brand: studio
   path: "/assets/img/press/logos/studio-mark-black-on-white.png"
   archive_name: studio-mark-black-on-white.png
   required: true
@@ -238,6 +249,7 @@ assets:
     alt: Símbolo preto da ilha sobre fundo branco
 - id: studio-mark-white-on-black
   category: logos
+  brand: studio
   path: "/assets/img/press/logos/studio-mark-white-on-black.png"
   archive_name: studio-mark-white-on-black.png
   required: true
