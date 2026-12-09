@@ -36,6 +36,7 @@ h2{font-size:clamp(1.7rem,4vw,2.4rem)}
 .hero .logo{width:min(560px,90%)}
 .badge{display:inline-block;background:var(--lime);color:var(--navy);padding:.25rem .9rem;border-radius:999px;font-size:.9rem;font-weight:700}
 .tagline{font-size:clamp(1.1rem,2.5vw,1.5rem);max-width:640px;margin:1rem auto 2rem}
+.hero-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem .65rem}
 .btn{display:inline-block;background:var(--lime);color:var(--navy);padding:.8rem 1.5rem;border:2px solid var(--lime);border-radius:10px;font:800 1rem "Space Grotesk",system-ui,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 8px 0 #667a22,0 13px 20px rgba(0,0,0,.3);transition:transform .12s ease,box-shadow .12s ease,background-color .12s ease}
 .btn:hover:not(.coming-soon){background:var(--bright);border-color:var(--bright);transform:translateY(-2px);box-shadow:0 10px 0 #667a22,0 16px 24px rgba(0,0,0,.3)}
 .btn:active:not(.coming-soon){transform:translateY(5px);box-shadow:0 3px 0 #667a22,0 5px 8px rgba(0,0,0,.3)}

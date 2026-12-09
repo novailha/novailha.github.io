@@ -10,8 +10,11 @@ en_url: /
   <span class="badge">{{ t.hero.badge }}</span>
   <h1>{% if s.images.game_logo != "" %}<img class="logo" src="{{ s.images.game_logo }}" alt="{{ s.game }}">{% else %}{{ s.game }}{% endif %}</h1>
   <p class="tagline">{{ t.hero.tagline }}</p>
-  {% if s.steam_url != "" %}<a class="btn" href="{{ s.steam_url }}">{{ t.hero.wishlist }}</a>{% else %}<span class="btn coming-soon" aria-disabled="true">{{ t.hero.wishlist }}</span>{% endif %}
-  <a class="btn ghost" href="#about">{{ t.hero.more }}</a>
+  <div class="hero-actions">
+    {% if s.steam_url != "" %}<a class="btn" href="{{ s.steam_url }}">{{ t.hero.wishlist }}</a>{% else %}<span class="btn coming-soon" aria-disabled="true">{{ t.hero.wishlist }}</span>{% endif %}
+    <a class="btn ghost" href="#about">{{ t.hero.more }}</a>
+    <a class="btn ghost" href="{{ t.base | append: 'press-kit/' | relative_url }}">{{ t.nav.press }}</a>
+  </div>
   <ul class="chips">{% for c in t.hero.chips %}<li>{{ c }}</li>{% endfor %}</ul>
 </section>
 <section id="trailer" class="alt"><div class="wrap trailer">
