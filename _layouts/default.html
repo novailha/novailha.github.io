@@ -45,7 +45,7 @@
   <footer>
     <nav>
       {% if s.steam_url != "" %}
-      <a href="{{ s.steam_url }}">{{ t.nav.steam }}</a>
+      <a href="{{ s.steam_url | steam_utm: 'footer' | escape }}">{{ t.nav.steam }}</a>
       {% else %}
       <span class="footer-soon">{{ t.nav.steam }}</span>
       {% endif %}

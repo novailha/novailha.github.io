@@ -1,6 +1,7 @@
 studio: Nova Ilha Estúdio
 location: Florianópolis, Brazil
 game: ROBOTS EVERYWHERE!
+# Use this clean URL in the press factsheet and downloads. Apply steam_utm only to site CTAs.
 steam_url: "https://store.steampowered.com/app/4502980/ROBOTS_EVERYWHERE/"
 email: contact@novailha.dev.br
 contact_endpoint: https://formspree.io/f/xeeoyrve

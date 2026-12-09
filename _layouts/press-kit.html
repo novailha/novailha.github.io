@@ -22,7 +22,7 @@ layout: default
     <div class="press-actions">
       {% include press-download.html archive=manifest.archives.press label=p.download %}
       {% include press-download.html archive=manifest.archives.video label=p.download_video %}
-      <a class="btn ghost" href="{{ s.steam_url }}">{{ t.hero.wishlist }}</a>
+      <a class="btn ghost" href="{{ s.steam_url | steam_utm: 'press_kit' | escape }}">{{ t.hero.wishlist }}</a>
     </div>
     {% if manifest.archives.press.updated %}
     <p class="press-meta">{{ p.updated }} <time datetime="{{ manifest.archives.press.updated }}">

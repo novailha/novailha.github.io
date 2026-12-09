@@ -35,3 +35,9 @@ The build includes only artwork listed under `steam_file` in the press kit confi
 1. Prepare exports in a fresh kit directory under the ignored `assets/videos/` folder. Generate its bilingual README with `bundle exec ruby scripts/build_press_kit.rb video-docs KIT_DIRECTORY`.
 2. Package `robots-everywhere-video-kit.zip` and upload it with the individual MP4s to a versioned public GitHub Release.
 3. Set `video_kit.url` and each video entry's `external_url` to the release download URLs.
+
+## Steam UTM links
+
+Keep `steam_url` in [`_data/site.yml`](_data/site.yml) untracked for press coverage and downloadable factsheets. For on-site Steam links, use `{{ s.steam_url | steam_utm: 'homepage' | escape }}` with the appropriate placement. The filter adds `utm_source=novailha`, `utm_medium=website`, and `utm_campaign=evergreen` in both languages.
+
+Use lowercase snake_case for `utm_content`. Existing placements are `homepage` for both homepage CTAs, `press_kit` for the press kit CTA, and `footer` for the site footer. Use `game_page`, `navigation`, `devlog`, or `trailer` when adding links to those placements. To add a new placement, update the allowlist in [the filter](_plugins/steam_utm.rb).
