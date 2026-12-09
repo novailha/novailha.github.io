@@ -69,6 +69,7 @@ class PressKit
 
   def write_video_docs(directory)
     write_readme(directory, 'video_readme')
+    write_media_usage(directory)
   end
 
   def verify_site
@@ -145,6 +146,10 @@ class PressKit
     path = File.join(root, name)
     FileUtils.mkdir_p(File.dirname(path))
     File.write(path, "#{body}\n")
+  end
+
+  def write_media_usage(root)
+    write_text(root, 'MEDIA-USAGE.txt', bilingual { |lang| usage(lang).join("\n\n") })
   end
 
   def write_readme(root, intro)
@@ -357,7 +362,7 @@ class PressKit
   def build_press(stage, output, assets)
     root = File.join(stage, @stem)
     write_readme(root, 'readme')
-    write_text(root, 'MEDIA-USAGE.txt', bilingual { |lang| usage(lang).join("\n\n") })
+    write_media_usage(root)
     write_factsheets(root)
     assets.each do |asset|
       next if asset['external'] || asset['include_in_archive'] == false
@@ -371,7 +376,7 @@ class PressKit
     stem = "#{PREFIX}-screenshots"
     root = File.join(stage, stem)
     screenshots.each { |asset| copy_asset(asset, root, output) }
-    write_text(root, 'MEDIA-USAGE.txt', bilingual { |lang| usage(lang).join("\n\n") })
+    write_media_usage(root)
     zip(stage, output, stem)
   end
 

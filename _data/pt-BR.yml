@@ -135,8 +135,8 @@ press:
   media_usage: Permissões de uso
   usage_pending: "Para solicitar permissão de uso destes materiais, entre em contato com a %studio% pelo e-mail %email%."
   usage:
-    - "Todos os materiais deste kit podem ser usados em matérias, análises, prévias, transmissões ao vivo, vídeos, miniaturas e publicações em redes sociais sobre %game%, inclusive em conteúdo monetizado."
+    - "A %studio% autoriza o uso dos materiais deste kit de imprensa para a cobertura ou divulgação de %game% ou do estúdio. Isso inclui matérias, análises, prévias, transmissões ao vivo, vídeos, miniaturas e publicações em redes sociais."
     - "Sempre que possível, dê os créditos a %game% e à %studio%."
     - "Para solicitar materiais adicionais, marcar entrevistas ou tirar dúvidas sobre licenciamento, escreva para %email%."
-  readme: "Este kit reúne informações sobre o jogo em inglês e português do Brasil. Consulte MEDIA-USAGE.txt para saber como solicitar ou usar os materiais."
+  readme: "Este kit reúne informações sobre o jogo em inglês e português do Brasil. Consulte MEDIA-USAGE.txt para saber como usar os materiais."
   video_readme: "Este kit reúne materiais em vídeo do jogo."

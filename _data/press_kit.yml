@@ -2,10 +2,10 @@
 updated: '2026-12-09'
 trailer_id: Vv07zTTI7N4
 # Enable only after the studio approves both translations in the locale files.
-media_usage_approved: false
+media_usage_approved: true
 # Published ZIP on external storage. Leave blank until the ZIP is available.
 video_kit:
-  url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.1.0/robots-everywhere-video-kit.zip
+  url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.1.1/robots-everywhere-video-kit.zip
   size_mb: '45.0'
 assets:
 - id: first-steps

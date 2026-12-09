@@ -135,7 +135,7 @@ press:
   media_usage: Media usage permissions
   usage_pending: "For permission to reuse these assets, please contact %studio% at %email%."
   usage:
-    - "All media assets in this kit may be used for editorial coverage, reviews, previews, livestreams, videos, thumbnails and social media content related to %game%, including monetized content."
+    - "%studio% authorizes you to use the media in this press kit to cover or promote %game% or the studio. This includes articles, reviews, previews, livestreams, videos, thumbnails and social media posts."
     - "Please credit %game% and %studio% where reasonably possible."
     - "For additional assets, interviews or other licensing inquiries, please contact us at %email%."
   readme: "This kit contains game information in English and Brazilian Portuguese. See MEDIA-USAGE.txt for media usage information."

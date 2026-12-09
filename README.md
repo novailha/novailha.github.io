@@ -32,7 +32,7 @@ The build includes only artwork listed under `steam_file` in the press kit confi
 
 ## Publish video assets
 
-1. Prepare exports in a fresh kit directory under the ignored `assets/videos/` folder. Generate its bilingual README with `bundle exec ruby scripts/build_press_kit.rb video-docs KIT_DIRECTORY`.
+1. Prepare exports in a fresh kit directory under the ignored `assets/videos/` folder. Generate its bilingual `README.txt` and `MEDIA-USAGE.txt` with `bundle exec ruby scripts/build_press_kit.rb video-docs KIT_DIRECTORY`.
 2. Package `robots-everywhere-video-kit.zip` and upload it with the individual MP4s to a versioned public GitHub Release.
 3. Set `video_kit.url` and each video entry's `external_url` to the release download URLs.
 
