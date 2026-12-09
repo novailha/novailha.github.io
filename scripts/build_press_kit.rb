@@ -67,7 +67,7 @@ class PressKit
   end
 
   def write_video_docs(directory)
-    write_common_docs(directory, 'video_readme')
+    write_readme(directory, 'video_readme')
   end
 
   def verify_site
@@ -145,14 +145,13 @@ class PressKit
     File.write(path, "#{body}\n")
   end
 
-  def write_common_docs(root, intro)
+  def write_readme(root, intro)
     game = @site.fetch('game')
     write_text(root, 'README.txt', "#{game}\n\n" + bilingual do |lang|
       copy = @locales.fetch(lang).fetch('press')
       [expand(copy.fetch(intro)), "#{copy.fetch('website')}: #{@website}",
        "#{copy.fetch('steam')}: #{@site.fetch('steam_url')}", "#{copy.fetch('email')}: #{@contact}"].join("\n")
     end)
-    write_text(root, 'MEDIA-USAGE.txt', bilingual { |lang| usage(lang).join("\n\n") })
   end
 
   def write_factsheets(root)
@@ -327,7 +326,8 @@ class PressKit
 
   def build_press(stage, output, assets)
     root = File.join(stage, @stem)
-    write_common_docs(root, 'readme')
+    write_readme(root, 'readme')
+    write_text(root, 'MEDIA-USAGE.txt', bilingual { |lang| usage(lang).join("\n\n") })
     write_factsheets(root)
     assets.each do |asset|
       next if asset['external'] || asset['include_in_archive'] == false

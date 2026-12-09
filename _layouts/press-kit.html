@@ -96,6 +96,18 @@ layout: default
   </section>
   {% endif %}
 
+  {% if t.faq.items.size > 0 %}
+  <section id="faq" aria-labelledby="press-faq-title">
+    <h2 id="press-faq-title">{{ t.faq.title }}</h2>
+    {% for item in t.faq.items %}
+    <details>
+      <summary>{{ item.q }}</summary>
+      <p>{{ item.a }}</p>
+    </details>
+    {% endfor %}
+  </section>
+  {% endif %}
+
   <section aria-labelledby="press-studio">
     <h2 id="press-studio">{{ p.studio_title }}</h2>
     <p>{{ p.studio | replace: '%studio%', s.studio }}</p>

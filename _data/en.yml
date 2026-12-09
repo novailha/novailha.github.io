@@ -138,4 +138,4 @@ press:
     - "Please credit %game% and %studio% where reasonably possible."
     - "For additional assets, interviews or other licensing inquiries, please contact us at %email%."
   readme: "This kit contains game information in English and Brazilian Portuguese. See MEDIA-USAGE.txt for media usage information."
-  video_readme: "This kit contains video assets for %game%. See MEDIA-USAGE.txt for media usage information."
+  video_readme: "This kit contains video assets for the game."
