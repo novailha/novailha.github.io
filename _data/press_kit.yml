@@ -5,8 +5,8 @@ trailer_id: Vv07zTTI7N4
 media_usage_approved: false
 # Published ZIP on external storage. Leave blank until the ZIP is available.
 video_kit:
-  url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.0.0/robots-everywhere-video-kit.zip
-  size_mb: '45.8'
+  url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.1.0/robots-everywhere-video-kit.zip
+  size_mb: '45.0'
 assets:
 - id: first-steps
   category: screenshots
@@ -103,77 +103,83 @@ assets:
     alt: O menu de seleção de fases com progresso e conquistas
 - id: game-logo-color
   category: logos
+  transparent_preview: true
   steam_file: LibraryLogo.png
   archive_name: game-logo-color.png
   en:
-    title: Game logo in color
+    title: Game logo in color (transparent background)
     alt: Green ROBOTS EVERYWHERE! title outlined in white with leaves on each side
   pt-BR:
-    title: Logo colorido do jogo
+    title: Logo colorido do jogo (fundo transparente)
     alt: Título ROBOTS EVERYWHERE! em verde com contorno branco e folhas nas laterais
 - id: studio-logo-color
   category: logos
   brand: studio
+  transparent_preview: true
   path: "/assets/img/press/logos/studio-logo-color.png"
   archive_name: studio-logo-color.png
   required: true
   light_preview: true
   en:
-    title: Studio logo in color
+    title: Studio logo in color (transparent background)
     alt: Color island mark and Nova Ilha Estúdio wordmark on a transparent background
   pt-BR:
-    title: Logo colorido do estúdio
+    title: Logo colorido do estúdio (fundo transparente)
     alt: Símbolo colorido da ilha e nome Nova Ilha Estúdio sobre fundo transparente
 - id: studio-mark-color
   category: logos
   brand: studio
+  transparent_preview: true
   path: "/assets/img/press/logos/studio-mark-color.png"
   archive_name: studio-mark-color.png
   required: true
   light_preview: true
   en:
-    title: Studio mark in color
-    alt: Geometric island mark in green and teal with a white outline
+    title: Studio mark in color (transparent background)
+    alt: Geometric island mark in green and teal with a white outline on a transparent background
   pt-BR:
-    title: Símbolo colorido do estúdio
-    alt: Símbolo geométrico da ilha em verde com contorno branco
+    title: Símbolo colorido do estúdio (fundo transparente)
+    alt: Símbolo geométrico da ilha em verde com contorno branco sobre fundo transparente
 - id: studio-mark-white
   category: logos
   brand: studio
+  transparent_preview: true
   path: "/assets/img/press/logos/studio-mark-white.png"
   archive_name: studio-mark-white.png
   required: true
   en:
-    title: White studio mark
+    title: White studio mark (transparent background)
     alt: White island mark on a transparent background
   pt-BR:
-    title: Símbolo branco do estúdio
+    title: Símbolo branco do estúdio (fundo transparente)
     alt: Símbolo branco da ilha sobre fundo transparente
 - id: studio-mark-black
   category: logos
   brand: studio
+  transparent_preview: true
   path: "/assets/img/press/logos/studio-mark-black.png"
   archive_name: studio-mark-black.png
   required: true
   light_preview: true
   en:
-    title: Black studio mark
+    title: Black studio mark (transparent background)
     alt: Black island mark on a transparent background
   pt-BR:
-    title: Símbolo preto do estúdio
+    title: Símbolo preto do estúdio (fundo transparente)
     alt: Símbolo preto da ilha sobre fundo transparente
 - id: studio-mark-white-svg
   category: logos
   brand: studio
+  transparent_preview: true
   path: "/assets/img/press/logos/studio-mark-white.svg"
   preview: "/assets/img/press/logos/studio-mark-white.png"
   archive_name: studio-mark-white.svg
   required: true
   en:
-    title: White studio mark (SVG)
+    title: White studio mark (SVG, transparent background)
     alt: White island mark on a transparent background
   pt-BR:
-    title: Símbolo branco do estúdio (SVG)
+    title: Símbolo branco do estúdio (SVG, fundo transparente)
     alt: Símbolo branco da ilha sobre fundo transparente
 - id: studio-logo-color-on-white
   category: logos
@@ -301,39 +307,39 @@ assets:
     alt: Vista panorâmica de dois robôs ao lado dos trilhos de uma cidade solarpunk
 - id: announcement-trailer
   category: videos
-  external_url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.0.0/announcement-trailer-1080p.mp4
+  external_url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.1.0/announcement-trailer-1080p.mp4
   archive_name: announcement-trailer-1080p.mp4
   en:
-    title: Announcement trailer (1080p)
+    title: Announcement trailer (1080p, 60 fps)
   pt-BR:
-    title: Trailer de anúncio (1080p)
+    title: Trailer de anúncio (1080p, 60 fps)
 - id: object-discovery
   category: videos
-  external_url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.0.0/object-discovery.mp4
+  external_url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.1.0/object-discovery.mp4
   archive_name: object-discovery.mp4
   en:
-    title: Object discovery
-    description: Alpha gameplay showing a hidden object behind a door.
+    title: Object discovery (60 fps)
+    description: Alpha gameplay showing a hidden object behind a door. 1170 × 658, 60 fps.
   pt-BR:
-    title: Descoberta de objeto
-    description: Trecho da versão alfa que mostra um objeto escondido atrás de uma porta.
+    title: Descoberta de objeto (60 fps)
+    description: Trecho da versão alfa que mostra um objeto escondido atrás de uma porta. 1170 × 658, 60 fps.
 - id: hint-mode-gameplay
   category: videos
-  external_url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.0.0/hint-mode-gameplay.mp4
+  external_url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.1.0/hint-mode-gameplay.mp4
   archive_name: hint-mode-gameplay.mp4
   en:
-    title: Hint mode gameplay
-    description: Alpha gameplay showing how a hint highlights a search area.
+    title: Hint mode gameplay (60 fps)
+    description: Alpha gameplay showing how a hint highlights a search area. 1170 × 658, 60 fps.
   pt-BR:
-    title: Jogabilidade com o modo dica
-    description: Trecho da versão alfa que mostra como uma dica destaca uma área de busca.
+    title: Jogabilidade com o modo dica (60 fps)
+    description: Trecho da versão alfa que mostra como uma dica destaca uma área de busca. 1170 × 658, 60 fps.
 - id: city-promo-clip
   category: videos
-  external_url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.0.0/city-promo-clip.mp4
+  external_url: https://github.com/novailha/novailha.github.io/releases/download/video-kit-v1.1.0/city-promo-clip.mp4
   archive_name: city-promo-clip.mp4
   en:
-    title: City promo clip
-    description: Short landscape clip of the city with the game logo and tagline.
+    title: City promo clip (60 fps)
+    description: Short landscape clip of the city with the game logo and tagline. 1170 × 658, 60 fps.
   pt-BR:
-    title: Clipe promocional da cidade
-    description: Clipe curto em formato horizontal com a cidade, o logotipo e o slogan do jogo.
+    title: Clipe promocional da cidade (60 fps)
+    description: Clipe curto em formato horizontal com a cidade, o logotipo e o slogan do jogo. 1170 × 658, 60 fps.
