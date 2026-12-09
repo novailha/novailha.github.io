@@ -7,7 +7,7 @@
     {% if asset.category == 'screenshots' %}
     <a href="{{ url | escape }}" aria-label="{{ p.open_image }} · {{ details.title | escape }}">
     {% endif %}
-      <img src="{{ asset.preview | relative_url | escape }}" alt="{{ details.alt | escape }}"
+      <img{% if asset.light_preview %} class="press-preview-light"{% endif %} src="{{ asset.preview | relative_url | escape }}" alt="{{ details.alt | escape }}"
         width="{{ asset.width }}" height="{{ asset.height }}" loading="lazy" decoding="async">
     {% if asset.category == 'screenshots' %}</a>{% endif %}
     {% endif %}

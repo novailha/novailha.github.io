@@ -11,7 +11,7 @@ The press kit uses [the asset configuration](_data/press_kit.yml) as its invento
 | Key art | Original PNG. Aim for 3840 × 2160 for landscape, 1080 × 1920 for portrait, or 1080 × 1080 for square | `assets/img/press/key-art/` |
 | Store and library artwork | Original PNG at the dimensions required by the storefront | [Shared artwork repository](README.md#use-the-shared-steam-artwork) |
 
-Keep original resolutions. Use a smaller preview for large artwork if needed. Add only files cleared for public distribution.
+Keep original resolutions for screenshots and storefront artwork. For oversized logo exports, use an optimized PNG that retains transparency and sharp edges. The build creates smaller previews for PNG logos. Set `light_preview: true` for artwork that needs a light preview background. Add only files cleared for public distribution.
 
 ## Video
 

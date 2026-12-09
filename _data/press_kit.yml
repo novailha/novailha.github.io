@@ -101,16 +101,152 @@ assets:
   pt-BR:
     title: Seleção de fases
     alt: O menu de seleção de fases com progresso e conquistas
-- id: studio-logo
+- id: game-logo-color
   category: logos
-  path: "/android-chrome-512x512.png"
-  archive_name: studio-logo.png
+  steam_file: LibraryLogo.png
+  archive_name: game-logo-color.png
   en:
-    title: Nova Ilha Estúdio logo
-    alt: Geometric island mark in green and teal
+    title: Game logo in color
+    alt: Green ROBOTS EVERYWHERE! title outlined in white with leaves on each side
   pt-BR:
-    title: Logo da Nova Ilha Estúdio
-    alt: Símbolo geométrico da ilha em tons de verde
+    title: Logo colorido do jogo
+    alt: Título ROBOTS EVERYWHERE! em verde com contorno branco e folhas nas laterais
+- id: studio-logo-color
+  category: logos
+  path: "/assets/img/press/logos/studio-logo-color.png"
+  archive_name: studio-logo-color.png
+  required: true
+  light_preview: true
+  en:
+    title: Studio logo in color
+    alt: Color island mark and Nova Ilha Estúdio wordmark on a transparent background
+  pt-BR:
+    title: Logo colorido do estúdio
+    alt: Símbolo colorido da ilha e nome Nova Ilha Estúdio sobre fundo transparente
+- id: studio-mark-color
+  category: logos
+  path: "/assets/img/press/logos/studio-mark-color.png"
+  archive_name: studio-mark-color.png
+  required: true
+  light_preview: true
+  en:
+    title: Studio mark in color
+    alt: Geometric island mark in green and teal with a white outline
+  pt-BR:
+    title: Símbolo colorido do estúdio
+    alt: Símbolo geométrico da ilha em verde com contorno branco
+- id: studio-mark-white
+  category: logos
+  path: "/assets/img/press/logos/studio-mark-white.png"
+  archive_name: studio-mark-white.png
+  required: true
+  en:
+    title: White studio mark
+    alt: White island mark on a transparent background
+  pt-BR:
+    title: Símbolo branco do estúdio
+    alt: Símbolo branco da ilha sobre fundo transparente
+- id: studio-mark-black
+  category: logos
+  path: "/assets/img/press/logos/studio-mark-black.png"
+  archive_name: studio-mark-black.png
+  required: true
+  light_preview: true
+  en:
+    title: Black studio mark
+    alt: Black island mark on a transparent background
+  pt-BR:
+    title: Símbolo preto do estúdio
+    alt: Símbolo preto da ilha sobre fundo transparente
+- id: studio-mark-white-svg
+  category: logos
+  path: "/assets/img/press/logos/studio-mark-white.svg"
+  preview: "/assets/img/press/logos/studio-mark-white.png"
+  archive_name: studio-mark-white.svg
+  required: true
+  en:
+    title: White studio mark (SVG)
+    alt: White island mark on a transparent background
+  pt-BR:
+    title: Símbolo branco do estúdio (SVG)
+    alt: Símbolo branco da ilha sobre fundo transparente
+- id: studio-logo-color-on-white
+  category: logos
+  path: "/assets/img/press/logos/studio-logo-color-on-white.png"
+  archive_name: studio-logo-color-on-white.png
+  required: true
+  en:
+    title: Color studio logo on white
+    alt: Color island mark and Nova Ilha Estúdio wordmark on white
+  pt-BR:
+    title: Logo colorido do estúdio sobre branco
+    alt: Símbolo colorido da ilha e nome Nova Ilha Estúdio sobre fundo branco
+- id: studio-logo-color-on-black
+  category: logos
+  path: "/assets/img/press/logos/studio-logo-color-on-black.png"
+  archive_name: studio-logo-color-on-black.png
+  required: true
+  en:
+    title: Color studio logo on black
+    alt: Color island mark and Nova Ilha Estúdio wordmark on black
+  pt-BR:
+    title: Logo colorido do estúdio sobre preto
+    alt: Símbolo colorido da ilha e nome Nova Ilha Estúdio sobre fundo preto
+- id: studio-logo-black-on-white
+  category: logos
+  path: "/assets/img/press/logos/studio-logo-black-on-white.png"
+  archive_name: studio-logo-black-on-white.png
+  required: true
+  en:
+    title: Black studio logo on white
+    alt: Black island mark and Nova Ilha Estúdio wordmark on white
+  pt-BR:
+    title: Logo preto do estúdio sobre branco
+    alt: Símbolo preto da ilha e nome Nova Ilha Estúdio sobre fundo branco
+- id: studio-logo-white-on-black
+  category: logos
+  path: "/assets/img/press/logos/studio-logo-white-on-black.png"
+  archive_name: studio-logo-white-on-black.png
+  required: true
+  en:
+    title: White studio logo on black
+    alt: White island mark and Nova Ilha Estúdio wordmark on black
+  pt-BR:
+    title: Logo branco do estúdio sobre preto
+    alt: Símbolo branco da ilha e nome Nova Ilha Estúdio sobre fundo preto
+- id: studio-mark-color-on-white
+  category: logos
+  path: "/assets/img/press/logos/studio-mark-color-on-white.png"
+  archive_name: studio-mark-color-on-white.png
+  required: true
+  en:
+    title: Color studio mark on white
+    alt: Color island mark on a white background
+  pt-BR:
+    title: Símbolo colorido do estúdio sobre branco
+    alt: Símbolo colorido da ilha sobre fundo branco
+- id: studio-mark-black-on-white
+  category: logos
+  path: "/assets/img/press/logos/studio-mark-black-on-white.png"
+  archive_name: studio-mark-black-on-white.png
+  required: true
+  en:
+    title: Black studio mark on white
+    alt: Black island mark on a white background
+  pt-BR:
+    title: Símbolo preto do estúdio sobre branco
+    alt: Símbolo preto da ilha sobre fundo branco
+- id: studio-mark-white-on-black
+  category: logos
+  path: "/assets/img/press/logos/studio-mark-white-on-black.png"
+  archive_name: studio-mark-white-on-black.png
+  required: true
+  en:
+    title: White studio mark on black
+    alt: White island mark on a black background
+  pt-BR:
+    title: Símbolo branco do estúdio sobre preto
+    alt: Símbolo branco da ilha sobre fundo preto
 - id: steam-header-capsule
   category: steam_assets
   steam_file: HeaderCapsule.png

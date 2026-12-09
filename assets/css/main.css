@@ -108,5 +108,6 @@ footer nav,footer .social{margin:1rem 0}
 .press-kit .btn + .press-artwork{margin-top:1.5rem}
 .press-artwork figure{margin:0;padding:1rem;background:var(--navy);border:1px solid var(--line);border-radius:18px}
 .press-artwork img{display:block;max-height:18rem;object-fit:contain;background:#103744}
+.press-artwork img.press-preview-light{background:var(--cream)}
 .press-artwork figcaption{margin-top:.75rem}
 @media(prefers-reduced-motion:reduce){.press-kit .btn{transition:none}}

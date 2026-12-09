@@ -258,7 +258,9 @@ class PressKit
         check_external(url)
         external = true
       elsif record['steam_file']
-        raise "Shared Steam artwork must use the steam_assets category (#{id})" unless category == 'steam_assets'
+        unless %w[steam_assets logos].include?(category)
+          raise "Shared Steam artwork must use the steam_assets or logos category (#{id})"
+        end
         next unless File.directory?(STEAM_ASSETS)
 
         url = stage_steam_asset(record, output)
@@ -278,10 +280,12 @@ class PressKit
       preview = record['preview']
       preview_file = nil
       width = height = nil
-      if (category == 'screenshots' || record['steam_file']) && !present?(preview)
+      raster_logo = category == 'logos' && url.end_with?('.png')
+      if (category == 'screenshots' || record['steam_file'] || raster_logo) && !present?(preview)
         preview = "/#{OUTPUT}/#{id}.webp"
         preview_file = File.join(output, "#{id}.webp")
-        image_command('convert', asset_path(url, output), '-resize', '960x540>', '-strip', '-quality', '82', preview_file)
+        size = raster_logo ? '640x640>' : '960x540>'
+        image_command('convert', asset_path(url, output), '-resize', size, '-strip', '-quality', '82', preview_file)
       elsif category != 'videos' || present?(preview)
         preview = url unless present?(preview)
         preview_file = asset_path(preview, output)
