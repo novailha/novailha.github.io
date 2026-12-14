@@ -26,9 +26,9 @@ features:
   title: How it plays
   items:
     - { title: "🔎 Hundreds of props, a few secrets", text: "Every scene is packed with props. Only some are hidden objects, the rest is there to be admired." }
-    - { title: "🌿 No timers, no pressure", text: "Take your time. A two-step hint system nudges you first and points closer only if you ask." }
-    - { title: "📖 Stories in objects", text: "Early eras hide family photos and toys. Later ones leave stopped clocks, old books and plants growing through the shelves." }
-    - { title: "🌍 One world, many eras", text: "From a cramped 2020s workshop to the 2130s, watch the same Earth change." }
+    - { title: "🌿 No rush, no stress", text: "Take your time. The first hint gives you a nudge. Ask again and it points you closer." }
+    - { title: "📖 Hidden stories", text: "In the early eras, you'll spot family photos and toys. Later, there are clocks that have stopped, old books and plants growing here and there." }
+    - { title: "🌍 One world, many eras", text: "From a cramped 2020s workshop to a megacity, watch the same Earth change." }
 eras:
   title: Eras
   intro: "5 levels, from first prototype to a thriving planet."
@@ -62,7 +62,7 @@ roadmap:
 faq:
   title: Questions
   items:
-    - { q: "Is there a demo?", a: "A free demo is planned. Announcements will be shared on our Steam page." }
+    - { q: "Is there a demo?", a: "We're planning a free demo. We'll share updates on our Steam page. You can also sign up for playtests on Steam." }
     - { q: "Is it single player?", a: "Yes, it is a single player game with no timers or penalties." }
     - { q: "Is Linux supported?", a: "Yes. ROBOTS EVERYWHERE! will support Linux and Steam Deck alongside Windows." }
     - { q: "Does it support controllers?", a: "Yes, controller support is planned." }
