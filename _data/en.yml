@@ -144,6 +144,6 @@ hunt:
   title: Find 6 robots on this page!
   robot: Hidden robot
   done: You found them!
-  message: Now find the rest on the main game
+  message: Now find the rest on the main game!
   wishlist: Wishlist
   reset: Reset
