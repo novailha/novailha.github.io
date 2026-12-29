@@ -57,7 +57,9 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
       - name: Install media build tools
-        run: sudo apt-get install -y imagemagick zip
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y imagemagick zip
       - name: Build Jekyll site and validate press kit
         # Outputs to the './_site' directory by default
         run: bundle exec ruby scripts/build_press_kit.rb
