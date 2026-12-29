@@ -23,6 +23,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/main.css">
+  {% if page.robot_hunt %}<link rel="stylesheet" href="/assets/css/hunt.css">{% endif %}
 </head>
 <body>
   <header class="top">
@@ -56,5 +57,6 @@
     <div class="social">{% include socials.html %}</div>
     <small>© {{ 'now' | date: '%Y' }} {{ s.studio }}</small>
   </footer>
+  {% if page.robot_hunt %}{% include hunt.html %}{% endif %}
 </body>
 </html>

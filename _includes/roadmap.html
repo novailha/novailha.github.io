@@ -1,0 +1,14 @@
+<section class="wrap">
+  <h2>{{ t.roadmap.title }}</h2>
+  <ol class="rows roadmap">
+    {% for r in t.roadmap.items %}
+    <li{% if forloop.first %} class="active" aria-current="step"{% endif %}>
+      <b>{{ r.when }}</b>
+      <div>
+        <strong>{% if r.steam and s.steam_url != "" %}<a href="{{ s.steam_url | steam_utm: 'homepage' | escape }}">{{ r.title }}</a>{% else %}{{ r.title }}{% endif %}</strong><br>
+        {{ r.text }}
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>

@@ -1,0 +1,33 @@
+<!-- Fade the cream Figma backdrop into a soft mask, then draw a white rim behind the sprite. -->
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <filter id="robot-key" color-interpolation-filters="sRGB" x="-15%" y="-15%" width="130%" height="130%">
+    <feColorMatrix values="1 0 0 0 0
+                           0 1 0 0 0
+                           0 0 1 0 0
+                          -2 -2 -2 5.54 0" result="robot"/>
+    <feGaussianBlur in="robot" stdDeviation=".85"/>
+    <feColorMatrix values="0 0 0 0 1
+                           0 0 0 0 1
+                           0 0 0 0 1
+                           0 0 0 5 -.15"/>
+    <feComposite in="robot" operator="over"/>
+  </filter>
+</svg>
+<aside class="hunt" hidden aria-label="{{ t.hunt.title }}">
+  <button class="hunt-toggle" type="button" aria-expanded="true" aria-controls="hunt-panel">
+    <span aria-live="polite" aria-atomic="true">
+      <span class="hunt-title">{{ t.hunt.title }}</span>
+      <span class="hunt-done" hidden>{{ t.hunt.done }}</span>
+      <strong class="hunt-count"></strong>
+    </span>
+  </button>
+  <div id="hunt-panel">
+    <div class="hunt-slots" aria-hidden="true"></div>
+    <div class="hunt-reward" hidden>
+      <p>{{ t.hunt.message }}</p>
+      <a class="btn" href="{{ s.steam_url | steam_utm: 'homepage' | escape }}">{{ t.hunt.wishlist }}</a>
+      <button type="button" class="btn ghost">{{ t.hunt.reset }}</button>
+    </div>
+  </div>
+</aside>
+<script defer src="/assets/js/hunt.js" data-label="{{ t.hunt.robot }}"></script>

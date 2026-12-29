@@ -49,14 +49,14 @@ glance:
     - { k: Sistemas suportados, v: "Windows, Linux" }
     - { k: Jogadores, v: "Um jogador" }
     - { k: Fases, v: "5, dos anos 2020 aos anos 2130" }
-    - { k: Idiomas, v: "A ser anunciado" }
+    - { k: Idiomas, v: "PT-BR e EN (mais idiomas previstos após o lançamento)" }
     - { k: Lançamento, v: "Data a ser anunciada" }
     - { k: Edições, v: "Edição Deluxe planejada, com artbook digital e trilha sonora" }
     - { id: studio, k: Estúdio, v: "Nova Ilha Estúdio, Florianópolis, Brasil" }
 roadmap:
-  title: O que vem por aí
+  title: Roteiro de desenvolvimento
   items:
-    - { when: Agora, title: Lista de desejos na Steam, text: "Acesse a página da Steam e adicione o jogo à sua lista de desejos." }
+    - { when: Agora, steam: true, title: Lista de desejos na Steam, text: "Acesse a página da Steam e adicione o jogo à sua lista de desejos." }
     - { when: Depois, title: Demo gratuita, text: "Data a ser anunciada." }
     - { when: Mais tarde, title: Lançamento completo, text: "Data a ser anunciada." }
 faq:
@@ -66,7 +66,7 @@ faq:
     - { q: "É só para uma pessoa jogar?", a: "Sim. É um jogo solo, sem cronômetro nem penalidades." }
     - { q: "Linux é suportado?", a: "Sim! ROBOTS EVERYWHERE! vai rodar no Linux, Steam Deck e Windows." }
     - { q: "Funciona com controle?", a: "Sim, controle está nos planos." }
-    - { q: "Vocês usam IA generativa?", a: "Usamos ferramentas de auxílio ao código. Todo o resto foi feito por humanos, sem IA generativa." }
+    - { q: "Vocês usam IA generativa?", a: "Usamos ferramentas de auxílio ao código. Todos os assets foram criados por pessoas. Em uma pequena parte dos objetos de cena, usamos o Figma AI para gerar detalhes como texturas, padrões de ruído ou shaders. Não somos vibecoders." }
     - { q: "Quem fez este jogo?", a: "A Nova Ilha Estúdio, um estúdio pequeno de Florianópolis." }
 cta:
   title: Lista de desejos na Steam
@@ -140,3 +140,10 @@ press:
     - "Para solicitar materiais adicionais, marcar entrevistas ou tirar dúvidas sobre licenciamento, escreva para %email%."
   readme: "Este kit reúne informações sobre o jogo em inglês e português do Brasil. Consulte MEDIA-USAGE.txt para saber como usar os materiais."
   video_readme: "Este kit reúne materiais em vídeo do jogo."
+hunt:
+  title: Ache 6 robôs nesta página!
+  robot: Robô escondido
+  done: Você encontrou todos!
+  message: Agora encontre os outros no jogo principal
+  wishlist: Lista de desejos
+  reset: Reiniciar

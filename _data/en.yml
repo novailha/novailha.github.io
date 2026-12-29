@@ -49,14 +49,14 @@ glance:
     - { k: Supported OSes, v: "Windows, Linux" }
     - { k: Players, v: "Single player" }
     - { k: Levels, v: "5, from the 2020s to the 2130s" }
-    - { k: Languages, v: "To be announced" }
+    - { k: Languages, v: "PT-BR and EN (more planned after launch)" }
     - { k: Release, v: "Date to be announced" }
     - { k: Editions, v: "Deluxe Edition planned, with digital artbook and soundtrack" }
     - { id: studio, k: Studio, v: "Nova Ilha Estúdio, Florianópolis, Brazil" }
 roadmap:
-  title: What's next
+  title: Roadmap
   items:
-    - { when: Now, title: Wishlist on Steam, text: "Visit the Steam store page and wishlist the game." }
+    - { when: Now, steam: true, title: Wishlist on Steam, text: "Visit the Steam store page and wishlist the game." }
     - { when: Next, title: Free demo, text: "Date to be announced." }
     - { when: Later, title: Full release, text: "Date to be announced." }
 faq:
@@ -66,7 +66,7 @@ faq:
     - { q: "Is it single player?", a: "Yes, it is a single player game with no timers or penalties." }
     - { q: "Is Linux supported?", a: "Yes. ROBOTS EVERYWHERE! will support Linux and Steam Deck alongside Windows." }
     - { q: "Does it support controllers?", a: "Yes, controller support is planned." }
-    - { q: "Does the project use generative AI?", a: "Code assist tools were used. All other assets were created by humans, with no generative AI used." }
+    - { q: "Does the project use generative AI?", a: "Code assist tools were used. All assets were created by humans, a minority of the props used Figma AI to generate details such as textures, noise patterns or shaders. We are not vibecoders." }
     - { q: "Who made this game?", a: "Nova Ilha Estúdio, a tiny studio from Florianópolis, Brazil." }
 cta:
   title: Wishlist on Steam
@@ -140,3 +140,10 @@ press:
     - "For additional assets, interviews or other licensing inquiries, please contact us at %email%."
   readme: "This kit contains game information in English and Brazilian Portuguese. See MEDIA-USAGE.txt for media usage information."
   video_readme: "This kit contains video assets for the game."
+hunt:
+  title: Find 6 robots on this page!
+  robot: Hidden robot
+  done: You found them!
+  message: Now find the rest on the main game
+  wishlist: Wishlist
+  reset: Reset

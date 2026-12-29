@@ -1,4 +1,5 @@
 ---
+robot_hunt: true
 pt_url: /pt-br/
 ---
 {% assign t = site.data[page.lang] %}
@@ -49,16 +50,15 @@ pt_url: /pt-br/
   {% include glance.html %}
 </div></section>
 
-<section class="wrap">
-  <h2>{{ t.roadmap.title }}</h2>
-  <ol class="rows roadmap">
-    {% for r in t.roadmap.items %}<li{% if forloop.first %} class="active" aria-current="step"{% endif %}><b>{{ r.when }}</b><div><strong>{{ r.title }}</strong><br>{{ r.text }}</div></li>{% endfor %}
-  </ol>
-</section>
+{% include roadmap.html %}
 
 <section id="faq" class="alt"><div class="wrap prose">
   <h2>{{ t.faq.title }}</h2>
-  {% for q in t.faq.items %}<details><summary>{{ q.q }}</summary><p>{{ q.a }}</p></details>{% endfor %}
+  {% for q in t.faq.items %}
+  {% if forloop.last %}<div class="last-question">{% endif %}
+  <details><summary>{{ q.q }}</summary><p>{{ q.a }}</p></details>
+  {% if forloop.last %}</div>{% endif %}
+  {% endfor %}
 </div></section>
 
 <section class="wrap center">
@@ -71,7 +71,7 @@ pt_url: /pt-br/
   {% endif %}
   <p>
     {{ t.press_line }} <a href="{{ t.base }}press-kit/">{{ t.nav.press }}</a>
-    {% if s.email != "" %} · <a href="mailto:{{ s.email }}">{{ s.email }}</a>{% endif %}
-    · <a href="{{ t.base }}contact/">{{ t.nav.contact }}</a>
+    {% if s.email != "" %} | <a href="mailto:{{ s.email }}">{{ s.email }}</a>{% endif %}
+    | <a href="{{ t.base }}contact/">{{ t.nav.contact }}</a>
   </p>
 </section>

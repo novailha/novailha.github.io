@@ -1,0 +1,45 @@
+.hunt{
+  position:fixed;z-index:10;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));
+  max-width:calc(100vw - 24px);background:var(--navy);border:2px solid var(--lime);
+  border-radius:18px;box-shadow:0 6px 24px #0006;text-align:center
+}
+.hunt-toggle{
+  display:flex;align-items:center;gap:.75rem;width:100%;min-height:44px;padding:.65rem .9rem;
+  border:0;background:none;color:inherit;font:700 .95rem "Space Grotesk",sans-serif;cursor:pointer
+}
+.hunt-toggle>span{display:flex;flex:1;align-items:center;justify-content:space-between;gap:.65rem}
+.hunt-count{color:var(--bright);font:800 1.1rem Oxanium,sans-serif}
+.hunt-toggle::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.hunt-toggle[aria-expanded=false]::after{transform:rotate(225deg)}
+#hunt-panel{padding:0 .8rem .85rem}
+.hunt-slots{display:flex;justify-content:space-evenly;align-items:center;background:var(--paper);border-radius:10px;padding:.5rem 0}
+.hunt-sprite{display:block;height:36px;width:auto;max-width:none;filter:url(#robot-key)}
+/* Two rightmost exports contain a sliver of the sheet divider. */
+.hunt-sprite.gardener-wink,.hunt-sprite.chef-wink{clip-path:inset(-12% 10% -12% -12%)}
+.hunt-slots .hunt-sprite:not(.found){filter:url(#robot-key) brightness(0) invert(1);opacity:.28}
+.hunt-reward p{font-size:.93rem;margin:.7rem 0}
+.hunt-reward .btn{font-size:.92rem;padding:.55rem .8rem;margin:0 .2rem .4rem;min-height:44px}
+.hunt-spot{position:relative}
+.hunt-target{
+  position:absolute;display:grid;place-items:center;width:50px;height:48px;
+  border:0;padding:0;background:none;cursor:pointer;overflow:hidden
+}
+.hunt-target .hunt-sprite{height:48px;transform:translateY(12px)}
+.hunt-target.pioneer-wave{right:22%;bottom:0}
+.hunt-target.chef-neutral{left:6%;top:calc(100% + .5em - 48px);font:inherit}
+.hunt-target.gardener-wink{left:calc(50% - 25px);bottom:100%}
+.hunt-target.gardener-cheer{right:6px;bottom:0}
+.hunt-target.gardener-cheer img{transform:translateY(18px)}
+.card.hunt-spot{padding-bottom:2.2rem}
+.hunt-target.pioneer-sleep{right:10px;bottom:100%}
+.hunt-target.pioneer-sleep img{height:40px;transform:translateY(20px)}
+.last-question.hunt-spot summary{padding-right:54px}
+.hunt-target.chef-wink{right:0;top:6px}
+footer:has(nav.hunt-spot){padding-bottom:calc(7rem + env(safe-area-inset-bottom))}
+.hunt-target:focus-visible,.hunt-toggle:focus-visible{outline:3px solid var(--bright);border-radius:12px}
+.hunt-target:disabled{opacity:0;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){
+  .hunt-target:disabled{transition:transform .35s,opacity .35s;transform:translateY(-18px)}
+  .hunt-slots .found{animation:collect .4s ease-out}
+  @keyframes collect{50%{transform:translateY(-6px)}}
+}

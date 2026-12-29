@@ -5,7 +5,7 @@
   <figure>
     {% if asset.preview %}
     {% if asset.category == 'screenshots' %}
-    <a href="{{ url | escape }}" aria-label="{{ p.open_image }} · {{ details.title | escape }}">
+    <a href="{{ url | escape }}" aria-label="{{ p.open_image }} | {{ details.title | escape }}">
     {% endif %}
       <img{% if asset.transparent_preview %} class="press-preview-transparent{% unless asset.light_preview %} press-preview-dark{% endunless %}"{% elsif asset.light_preview %} class="press-preview-light"{% endif %} src="{{ asset.preview | relative_url | escape }}" alt="{{ details.alt | escape }}"
         {% if asset.preview_small %}srcset="{{ asset.preview_small | relative_url }} {{ asset.small_width }}w, {{ asset.preview | relative_url }} {{ asset.width }}w"
@@ -17,7 +17,7 @@
       <strong>{{ details.title | escape }}</strong>
       {% if details.description %}<p>{{ details.description | escape }}</p>{% endif %}
       <a data-press-download href="{{ url | escape }}"{% unless asset.external %} download="{{ asset.archive_name | default: '' | escape }}"{% endunless %}
-        aria-label="{{ p.download_asset }} · {{ details.title | escape }}">{{ p.download_asset }}</a>
+        aria-label="{{ p.download_asset }} | {{ details.title | escape }}">{{ p.download_asset }}</a>
     </figcaption>
   </figure>
   {% endfor %}
